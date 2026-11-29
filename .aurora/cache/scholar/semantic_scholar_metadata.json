@@ -19008,6 +19008,58 @@
         "year": 2026
       }
     },
+    "arxiv:2611.34831": {
+      "cached_at": "2026-11-29T07:50:38.464815+00:00",
+      "data": {
+        "abstract": "Knowledge distillation enables the deployment of large language models through smaller student models, but the compression process can introduce regressions in trustworthiness even when downstream performance is preserved. Repairing such failures is challenging because the original distillation corpus is often unavailable, while direct preference optimization may alter capabilities inherited from the teacher. We propose a targeted repair framework based on the proximal Bregman response function (PBRF) that addresses both limitations. We estimate the curvature required for PBRF using a surrogate proxy dataset, removing dependence on the original transfer corpus, and extend the framework to preference-based supervision through an odds-ratio objective. This enables the use of preferred and dispreferred response pairs while constraining changes to the distilled model. Our results show that the proposed approach improves targeted trustworthiness behaviors for both pre-training and post-training models while largely preserving downstream performance, providing a practical alternative to re-distillation or unconstrained preference optimization. Our experiment results show that across different distilled models, the trustworthy regression can be improved by up to 8% with less than 1% decrement in perplexity.",
+        "authors": [
+          {
+            "authorId": "2275056815",
+            "name": "Shubham Kumar"
+          },
+          {
+            "authorId": "2073933723",
+            "name": "Devendra Vyas"
+          },
+          {
+            "authorId": "2589228641",
+            "name": "Vidushi Agarwal"
+          },
+          {
+            "authorId": "2589229586",
+            "name": "Jayin Khanna"
+          },
+          {
+            "authorId": "2367235561",
+            "name": "A. Prathosh"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2611.34831",
+          "CorpusId": 296293046
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.34831, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "8022b2138c9abca8bc3330ac3d8391c981a9967f",
+        "title": "Repairing the Trustworthiness of Distilled Language Models",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "The results show that the proposed approach improves targeted trustworthiness behaviors for both pre-training and post-training models while largely preserving downstream performance, providing a practical alternative to re-distillation or unconstrained preference optimization."
+        },
+        "url": "https://www.semanticscholar.org/paper/8022b2138c9abca8bc3330ac3d8391c981a9967f",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "arxiv:2611.34848": {
       "cached_at": "2026-11-28T08:16:28.630841+00:00",
       "data": {
