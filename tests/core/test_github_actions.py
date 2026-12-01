@@ -97,7 +97,11 @@ def test_dependency_audits_are_isolated_from_digest_delivery() -> None:
     assert "schedule:" in audit_workflow
     assert "pull_request:" in audit_workflow
     assert "push:" in audit_workflow
+    assert "--no-emit-project" in audit_workflow
     assert "uvx --from pip-audit pip-audit" in audit_workflow
+    assert "npm --prefix web ci --no-audit" in audit_workflow
+    assert "npm --prefix web run build" in audit_workflow
+    assert "npm --prefix web run verify:pages" in audit_workflow
     assert (
         "npm --prefix web audit --audit-level=high "
         "--registry=https://registry.npmjs.org" in audit_workflow
@@ -108,5 +112,5 @@ def test_dependency_audits_are_isolated_from_digest_delivery() -> None:
     assert "git -C \"$PUBLISH_DIR\" push origin gh-pages" not in audit_workflow
     assert "package-ecosystem: npm" in dependabot
     assert "directory: /web" in dependabot
-    assert "package-ecosystem: pip" in dependabot
+    assert "package-ecosystem: uv" in dependabot
     assert "package-ecosystem: github-actions" in dependabot

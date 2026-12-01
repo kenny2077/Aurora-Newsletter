@@ -47,9 +47,9 @@ jobs:
       - name: Audit locked dependencies
         run: |
           REQ_FILE="$(mktemp)"
-          uv export --locked --dev --format requirements-txt --no-hashes > "$REQ_FILE"
+          trap 'rm -f "$REQ_FILE"' EXIT
+          uv export --locked --dev --format requirements-txt --no-hashes --no-emit-project > "$REQ_FILE"
           timeout 90s uvx --from pip-audit pip-audit -r "$REQ_FILE" --no-deps --timeout 10
-          rm "$REQ_FILE"
 
   web:
     name: Audit web dependencies
@@ -83,3 +83,9 @@ jobs:
             fi
             echo "npm audit transport failed; retrying once."
           done
+      - name: Verify Astro Pages build
+        if: ${{ github.event_name != 'schedule' }}
+        run: |
+          npm --prefix web ci --no-audit
+          npm --prefix web run build
+          npm --prefix web run verify:pages
