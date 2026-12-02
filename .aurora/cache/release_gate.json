@@ -2,14 +2,6 @@
   "runs": [
     {
       "blockers": [],
-      "checked_at": "2026-11-16T07:04:39.001651+00:00",
-      "clean": true,
-      "mode": "unified_digest",
-      "run_id": "run-20261116T070227Z",
-      "warnings": []
-    },
-    {
-      "blockers": [],
       "checked_at": "2026-11-17T08:19:58.823276+00:00",
       "clean": true,
       "mode": "unified_digest",
@@ -111,7 +103,15 @@
       "mode": "unified_digest",
       "run_id": "run-20261201T162727Z",
       "warnings": []
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-02T21:55:18.736259+00:00",
+      "clean": true,
+      "mode": "unified_digest",
+      "run_id": "run-20261202T215236Z",
+      "warnings": []
     }
   ],
-  "updated_at": "2026-12-01T16:30:44.635829+00:00"
+  "updated_at": "2026-12-02T21:55:18.736331+00:00"
 }

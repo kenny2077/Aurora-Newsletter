@@ -19156,6 +19156,699 @@
         "year": 2026
       }
     },
+    "arxiv:2612.01412": {
+      "cached_at": "2026-12-02T21:53:11.449551+00:00",
+      "data": {
+        "abstract": "Grammatical Evolution (GE) is an evolutionary algorithm that uses context-free grammars to map genotypes to well-structured solution phenotypes. Although GE is widely adopted in evolutionary computing research, the lack of sufficient flexibility and modularity in available libraries limits its further adoption. To address this issue, we introduce FinchGE, an open-source Python library with a modular architecture allowing customisation of algorithm definitions, search operators, and optimisation strategies. FinchGE also includes built-in utilities for experimentation with parallel execution and checkpointing support. We validated FinchGE against the established PonyGE2 framework on three symbolic regression benchmarks, finding no statistically significant difference in any of the 12 benchmark/initialiser comparisons. FinchGE is thoroughly documented and is available under the MIT license at https://github.com/finchGE/finchge, with documentation at https://finchge.readthedocs.io.",
+        "authors": [
+          {
+            "authorId": "70201876",
+            "name": "Sudarshan Pant"
+          },
+          {
+            "authorId": "2314387071",
+            "name": "Michael O'Neill"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.01412",
+          "CorpusId": 296716022
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.01412, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "b9ab78fadfc6119391b7c253f70f49d41ad89f66",
+        "title": "FinchGE: A Modular Python Library for Grammatical Evolution",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "FinchGE, an open-source Python library with a modular architecture allowing customisation of algorithm definitions, search operators, and optimisation strategies, is introduced, finding no statistically significant difference in any of the 12 benchmark/initialiser comparisons."
+        },
+        "url": "https://www.semanticscholar.org/paper/b9ab78fadfc6119391b7c253f70f49d41ad89f66",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.01924": {
+      "cached_at": "2026-12-02T21:53:33.973253+00:00",
+      "data": {
+        "abstract": "As a human needs collaboration to complete challenging tasks, a humanoid also needs collaboration to expand its individual capabilities. Despite its importance, such collaboration remains underexplored in challenging environments. Existing methods focus on cooperation in open spaces or obstacle avoidance by a single humanoid. We present TeamField, a reinforcement learning framework that orchestrates the motion of an entire humanoid team in challenging environments. TeamField models the object and all humanoids as a single rigid body and introduces a novel field that jointly guides the team's translation and rotation toward the goal through collision-free space. TeamField converts this motion into distinct commands for individual humanoids. Through two-stage training, the policy first learns to follow diverse team commands in open space, then learns to execute TeamField's commands in cluttered environments. To evaluate humanoid collaboration, we also introduce CarryBench, a benchmark for cooperative carrying through narrow passages, sharp corners, and cluttered environments. TeamField outperforms existing methods on unseen layouts and course types, particularly in confined spaces that require precise team motion. See https://jinxxo-j.github.io/TeamField/ for more information.",
+        "authors": [
+          {
+            "authorId": "2591801279",
+            "name": "Jin-Woo Jang"
+          },
+          {
+            "authorId": null,
+            "name": "Jaewon Lee"
+          },
+          {
+            "authorId": "2279567635",
+            "name": "Mang-Yu Kong"
+          },
+          {
+            "authorId": "2591775889",
+            "name": "Minsu Jeon"
+          },
+          {
+            "authorId": "9096596",
+            "name": "HyungGi Jo"
+          },
+          {
+            "authorId": null,
+            "name": "Euntai Kim"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.01924",
+          "CorpusId": 296716035
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.01924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "289c845188fadfeebcd5759d12fac9056eed7f19",
+        "title": "TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "TeamField is presented, a reinforcement learning framework that orchestrates the motion of an entire humanoid team in challenging environments that outperforms existing methods on unseen layouts and course types, particularly in confined spaces that require precise team motion."
+        },
+        "url": "https://www.semanticscholar.org/paper/289c845188fadfeebcd5759d12fac9056eed7f19",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.02065": {
+      "cached_at": "2026-12-02T21:53:13.534558+00:00",
+      "data": {
+        "abstract": "Large language models are increasingly used in settings where information must be evaluated not only for content, but also for reliability. This paper introduces a human-grounded evaluation of source-sensitive calibration in Turkish and English.\\footnote{All data and code are available at: https://github.com/ysufsimsek/Not-All-Evidence-Is-Equal-Source-Sensitive-Calibration-in-Large-Language-Models/tree/main} Across hearer-side uptake tasks, we manipulate source reliability while holding propositional content constant, and test whether humans and LLMs adjust action-readiness judgments according to source trustworthiness. Turkish human participants show robust source sensitivity: they are substantially more willing to act on information attributed to high-trust sources than to low-trust sources, while Turkish evidential morphology itself does not independently affect uptake once the source is overtly specified. LLMs show weaker calibration. In Turkish, models partially register explicit source reliability, but the effect is much smaller than in humans and there is no reliable effect of the \\textit{-DI}/\\textit{-mI\\c{s}} contrast. In English, models show small effects of both source reliability and the lexical marker \\emph{apparently}, but no robust interaction between them. These results suggest that current LLMs encode source cues only partially and often fail to convert them into human-like judgments about when information is reliable enough to guide action.",
+        "authors": [
+          {
+            "authorId": "2349805610",
+            "name": "Sercan Karaka\u015f"
+          },
+          {
+            "authorId": "46253616",
+            "name": "Yusuf \u015eim\u015fek"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.02065",
+          "CorpusId": 295544814,
+          "DOI": "10.18653/2026.emnlp-main.1306"
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.02065, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": "CCBY",
+          "status": "HYBRID",
+          "url": "https://aclanthology.org/2026.emnlp-main.1306.pdf"
+        },
+        "paperId": "93a00079695ec1a18571d2163b21e753c6d0fd1b",
+        "title": "Not All Evidence Is Equal: Source-Sensitive Calibration in Large Language Models",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "A human-grounded evaluation of source-sensitive calibration in Turkish and English is introduced, suggesting that current LLMs encode source cues only partially and often fail to convert them into human-like judgments about when information is reliable enough to guide action."
+        },
+        "url": "https://www.semanticscholar.org/paper/93a00079695ec1a18571d2163b21e753c6d0fd1b",
+        "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.02190": {
+      "cached_at": "2026-12-02T21:53:07.269899+00:00",
+      "data": {
+        "abstract": "Real-world image datasets are deeply hierarchical, yet unsupervised hierarchical representation learning remains underdeveloped. Hyperbolic space is geometrically ideal for embedding trees with low distortion due to its exponential volume growth, but existing unsupervised hyperbolic methods either fail to scale beyond a few thousand points or depend heavily on class supervision. We bridge this gap with HyperTree, a scalable, capacity-efficient framework with a fully unsupervised objective, built on three contributions: (i) a geometrically consistent, closed-form definition of the hyperbolic Lowest Common Ancestor, valid across hyperbolic manifolds of arbitrary curvatures; (ii) an almost everywhere differentiable hierarchical objective based on Dasgupta's cost that is bounded and invariant to dataset scale; and (iii) a sample-complexity guarantee that enables scaling to datasets such as ImageNet-1k and iNaturalist-2018. Across four benchmarks, HyperTree outperforms Euclidean deep-clustering baselines by wide margins on hierarchical dendrogram purity and surpasses supervised hyperbolic baselines even when the baseline uses up to 8x more dimensions. We release our code at https://github.com/univie-dm/HyperTree.",
+        "authors": [
+          {
+            "authorId": "2329185496",
+            "name": "Thomas Lang"
+          },
+          {
+            "authorId": "2121328057",
+            "name": "Kevin Sidak"
+          },
+          {
+            "authorId": "2051282531",
+            "name": "A. Beer"
+          },
+          {
+            "authorId": "3302876",
+            "name": "Sebastian Tschiatschek"
+          },
+          {
+            "authorId": "2472355",
+            "name": "Yllka Velaj"
+          },
+          {
+            "authorId": "144372623",
+            "name": "C. Plant"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.02190",
+          "CorpusId": 296716410
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.02190, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "70eb5f22551f7404f386c84a68451f4a673bd638",
+        "title": "HyperTree: Scalable Unsupervised Hierarchy Discovery in Hyperbolic Space",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Across four benchmarks, HyperTree outperforms Euclidean deep-clustering baselines by wide margins on hierarchical dendrogram purity and surpasses supervised hyperbolic baselines even when the baseline uses up to 8x more dimensions."
+        },
+        "url": "https://www.semanticscholar.org/paper/70eb5f22551f7404f386c84a68451f4a673bd638",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.02194": {
+      "cached_at": "2026-12-02T21:53:45.210382+00:00",
+      "data": {
+        "abstract": "Dexterous retargeting requires robot hands to reproduce human manipulation despite differences in hand morphology and contact geometry. Kinematic mappings provide robot commands, but preserving the demonstrated object motion often requires further optimization for each trajectory. We present ReDexT, a shared residual policy that adjusts these commands using the execution state and reference motion. Our training combines control augmentation with broader motion coverage to improve generalization to new trajectories. We first perturb successful optimized control sequences while retaining their motion targets, then expand training to additional trajectories using inverse-kinematics commands. On 256 benchmark cases in single-hand simulation, ReDexT achieves 56.12% zero-shot success, compared with 51.72% for ManipTrans and 49.87% for SPIDER. Adapting one policy on the evaluated targets raises success to 81.38% after 10k updates. Single-trajectory adaptation raises unseen-object success from 28.25% to 60.45% in 7.3 minutes per trajectory on average. Ablations identify control augmentation and motion coverage as the main contributors to zero-shot performance. Separately trained policies extend the procedure to four additional robot hands. Project page: https://aim-uofa.github.io/ReDexT/.",
+        "authors": [
+          {
+            "authorId": null,
+            "name": "Jin-Chuan Shi"
+          },
+          {
+            "authorId": null,
+            "name": "Yangjinhui Xu"
+          },
+          {
+            "authorId": null,
+            "name": "Li-Yang Li"
+          },
+          {
+            "authorId": null,
+            "name": "Mu-Zhi Zhu"
+          },
+          {
+            "authorId": null,
+            "name": "Jia-Dong Hong"
+          },
+          {
+            "authorId": null,
+            "name": "Yue Hu"
+          },
+          {
+            "authorId": null,
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": null,
+            "name": "Chun-Hua Shen"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.02194",
+          "CorpusId": 296717249
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.02194, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "e07c9c26ca493843b9b6f97a9dd1118e66044081",
+        "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work presents ReDexT, a shared residual policy that adjusts robot commands using the execution state and reference motion to improve generalization to new trajectories and extends the procedure to four additional robot hands."
+        },
+        "url": "https://www.semanticscholar.org/paper/e07c9c26ca493843b9b6f97a9dd1118e66044081",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.02222": {
+      "cached_at": "2026-12-02T21:53:36.040205+00:00",
+      "data": {
+        "abstract": "Tabular foundation models (TFMs) predict each test row by attending over a context of labelled training rows, so a prediction is only as good as the set of rows attention averages over. While these models perform well in low-data regimes, current state-of-the-art models employ context curation to generalize over larger datasets. Existing curation methods either sharpen attention with a temperature or shrink the context with nearest-neighbour retrieval. We prove that temperature scaling faces an inherent trade-off: a single scalar must balance suppressing the uninformative tail against preserving the attention mass over the entire informative set. Retrieval avoids this trade-off by explicitly selecting which samples enter the context in the first place. Yet in doing so, it uses row similarity as a proxy for the attention that the model would assign to each row. We address the limitations of both curation types with a new model-agnostic mechanism: Tabular Selective Attention (TSA). TSA learns a non-negative score for each test/training-row pair that reshapes the attention distribution into one that favours all informative samples rather than just a subset. Across different architectures, such as TabICLv2 and TabDPT, TSA outperforms existing curation methods on the TabArena benchmark. Leveraging these TSA scores to prune uninformative rows from context, we can speed up its inference while largely preserving accuracy. Code can be found at https://github.com/daniallegue/TSA.",
+        "authors": [
+          {
+            "authorId": "2229809836",
+            "name": "Rohith Saai Pemmasani Prabakaran"
+          },
+          {
+            "authorId": "2391713891",
+            "name": "Daniel De Dios Allegue"
+          },
+          {
+            "authorId": "2329555984",
+            "name": "Nour Shaheen"
+          },
+          {
+            "authorId": "27540652",
+            "name": "David Holzm\u00fcller"
+          },
+          {
+            "authorId": "51309767",
+            "name": "Madelon Hulsebos"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.02222",
+          "CorpusId": 296716939
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.02222, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "f84e3320f994a1c6b5f88e7144a44a2d2c7128af",
+        "title": "Tabular Selective Attention",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work addresses the limitations of both curation types with a new model-agnostic mechanism: Tabular Selective Attention (TSA), which learns a non-negative score for each test/training-row pair that reshapes the attention distribution into one that favours all informative samples rather than just a subset."
+        },
+        "url": "https://www.semanticscholar.org/paper/f84e3320f994a1c6b5f88e7144a44a2d2c7128af",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.02290": {
+      "cached_at": "2026-12-02T21:53:47.280271+00:00",
+      "data": {
+        "abstract": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception. Evaluating each offspring and its parent on identical task configurations yields paired rollouts that reveal improvements and regressions and guide evolutionary selection. Experience accumulated during search is distilled into a persistent library of executable skills, textual insights, and complete planners, allowing subsequent searches to build upon previously developed solutions. We conduct an extensive evaluation of GigaEvo-Robotics on long-horizon mobile manipulation, with evolved planners achieving a mean task-level Q-score of 0.689 across the 14 reported BEHAVIOR-1K tasks and perform manipulation tasks in previously unseen RoboCasa365 kitchens without further adaptation. We also evaluate real-to-sim-to-real transfer across different robot embodiments and test the controllers on memory-intensive tabletop tasks, where they achieve 98.36% success across 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original. Project website: https://gigaevo-robotics.github.io",
+        "authors": [
+          {
+            "authorId": "2334474457",
+            "name": "E. Cherepanov"
+          },
+          {
+            "authorId": "2334472921",
+            "name": "N. Kachaev"
+          },
+          {
+            "authorId": "122844784",
+            "name": "A. Ermakov"
+          },
+          {
+            "authorId": "1412570582",
+            "name": "A. Staroverov"
+          },
+          {
+            "authorId": "2372998751",
+            "name": "A. Onishchenko"
+          },
+          {
+            "authorId": "2569576365",
+            "name": "Damir Shodiev"
+          },
+          {
+            "authorId": "2376192187",
+            "name": "Artem Pshenitsyn"
+          },
+          {
+            "authorId": "2376393340",
+            "name": "A. Spiridonov"
+          },
+          {
+            "authorId": "2283772485",
+            "name": "Konstantin Soshin"
+          },
+          {
+            "authorId": "2283773820",
+            "name": "A. Krapukhin"
+          },
+          {
+            "authorId": "2332029298",
+            "name": "Viktoriia Zinkovich"
+          },
+          {
+            "authorId": "2505831774",
+            "name": "Victoria Smirnova"
+          },
+          {
+            "authorId": "51114349",
+            "name": "V. Shakhuro"
+          },
+          {
+            "authorId": "120116947",
+            "name": "D. Yudin"
+          },
+          {
+            "authorId": "35234816",
+            "name": "A. Panov"
+          },
+          {
+            "authorId": "153780959",
+            "name": "A. Kovalev"
+          },
+          {
+            "authorId": "2062318821",
+            "name": "T. Zemskova"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.02290",
+          "CorpusId": 296715072
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.02290, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "654410691dc61b9249bfa2c37524c49d488db044",
+        "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "GigaEvo-Robotics is introduced, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers that combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception."
+        },
+        "url": "https://www.semanticscholar.org/paper/654410691dc61b9249bfa2c37524c49d488db044",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.02370": {
+      "cached_at": "2026-12-02T21:53:15.613469+00:00",
+      "data": {
+        "abstract": "Multimodal large language models typically apply one visual processing path to questions with sharply different evidence requirements. A localized second view can reveal small objects or text, but it can also add cost, remove global context, or induce a generic second-pass effect. Accuracy gains alone therefore leave the source of improvement ambiguous. We present a controlled study of selective visual reinspection for frozen multimodal models. Active utility records repairs of incorrect direct answers and harms to correct ones, while matched controls replace the question-conditioned crop with a repeated original image, center crop, or random crop. On the pooled detail-centric family, localized reinspection outperforms all three controls under cluster-aware tests, while confidence routing concentrates positive utility on selected examples. A fixed-answerer intervention raises InternVL3 accuracy when its self-predicted crop is replaced by a Qwen-predicted crop, indicating that localization quality is a major bottleneck on V*. MMVP and Diagram+Table reveal generic reconsideration and lost-context failure modes. Reinspection helps when the acquired view supplies relevant evidence without removing necessary context. The code is publicly available at https://github.com/detimage123/SVR.",
+        "authors": [
+          {
+            "authorId": "2379761890",
+            "name": "Cheng-Hao Yue"
+          },
+          {
+            "authorId": null,
+            "name": "Yu Luo"
+          },
+          {
+            "authorId": null,
+            "name": "Yuan-Long Zhang"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.02370",
+          "CorpusId": 296717196
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.02370, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "e981bcb1f64567c2cadd9b9d93260cebf1197526",
+        "title": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "A fixed-answerer intervention raises InternVL3 accuracy when its self-predicted crop is replaced by a Qwen-predicted crop, indicating that localization quality is a major bottleneck on V*."
+        },
+        "url": "https://www.semanticscholar.org/paper/e981bcb1f64567c2cadd9b9d93260cebf1197526",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.02376": {
+      "cached_at": "2026-12-02T21:53:05.180377+00:00",
+      "data": {
+        "abstract": "Recent advances in AI have enabled a new class of self-evolving agents capable of taking in multimodal inputs and feedback for continuous self-adaptation. However, studies have shown that they do not always evolve as intended, resulting in a deterioration of agent's trustworthiness, which is called misevolution. To date, there is no successful method that detects and prevents misevolution. Further, the extent of misevolution in multimodal agents remains unexplored across different trustworthiness aspects, such as safety, robustness, fairness, privacy, and truthfulness. We address this gap by introducing uncertainty and intent alignment as internal and behavioral anomaly measures that can detect misevolution and by analyzing their effectiveness across several dimensions of trustworthiness. Using this analysis, we propose, ADAPT, an intent-based, uncertainty-aware, trajectory-based framework which reduced misevolution by up to 65 percentage points across four evolutionary pathways (model, tool, workflow and memory). Across all settings, ADAPT outperforms the baseline mitigation across almost all four evolutionary pathways and both modalities, and in several settings even surpasses the trustworthiness of the unevolved base agent, showing that the ADAPT framework can do more than undo misevolution. Our findings reveal critical factors affecting agent evolution. (i) Visual cues provide contextual grounding that can partially mitigate misevolution, but may still be overridden by memory-driven language priors, and (ii) ADAPT interventions are more effective when conveyed through natural-language instructions rather than numerical signals. Code, trained models, and the project page are available on https://github.com/ADAPT-sea/self-evolve-safely , https://hf.co/collections/ADAPT-sea/self-evolve-safely , and https://adapt-sea.github.io/self-evolve-safely-page/ .",
+        "authors": [
+          {
+            "authorId": "2375065668",
+            "name": "Tar\u0131k Ege Bilsel"
+          },
+          {
+            "authorId": "2591797634",
+            "name": "Ekin \u015eahin"
+          },
+          {
+            "authorId": "2591797286",
+            "name": "Ender Enes Tan"
+          },
+          {
+            "authorId": "2591797459",
+            "name": "Ece Elcin Oztekin"
+          },
+          {
+            "authorId": "2591797172",
+            "name": "Paul Pu Liang"
+          },
+          {
+            "authorId": "48382704",
+            "name": "Sinan Kalkan"
+          },
+          {
+            "authorId": "2591794482",
+            "name": "Jiaee Cheong Middle East Technical University"
+          },
+          {
+            "authorId": "2565942393",
+            "name": "Massachusetts Institute of Technology"
+          },
+          {
+            "authorId": "2591796725",
+            "name": "Harvard University"
+          }
+        ],
+        "citationCount": 1,
+        "externalIds": {
+          "ArXiv": "2612.02376",
+          "CorpusId": 296715412
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 1,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.02376, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "bf6ae2e798a0ef58f7a21cd96cc3b14a098a5ac2",
+        "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Across all settings, ADAPT outperforms the baseline mitigation across almost all four evolutionary pathways and both modalities, and in several settings even surpasses the trustworthiness of the unevolved base agent, showing that the ADAPT framework can do more than undo misevolution."
+        },
+        "url": "https://www.semanticscholar.org/paper/bf6ae2e798a0ef58f7a21cd96cc3b14a098a5ac2",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.02438": {
+      "cached_at": "2026-12-02T21:53:24.796887+00:00",
+      "data": {
+        "abstract": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines record odors. However, olfactory reasoning lacks benchmarks: existing olfaction datasets focus on odor classification or retrieval, and multimodal benchmarks omit olfaction. To this end, we introduce SniffQA, to our knowledge the first benchmark for vision-olfaction-language (VOL) question answering, with 30K questions across 16 tasks on 4,596 images, each assigned real e-nose recordings of 111 food-odor mixtures. We fix the smell of each image before writing its questions, which controls which sources are hidden and makes both vision and olfaction necessary. We further provide challenging evaluation settings, including held-out mixtures and a corruption set (e.g., darkness, haze, and occlusion), with human review and refinement. Based on SniffQA, we propose a novel bio-inspired approach, SniffTrace, for the perception bottleneck: existing e-nose encoders identify the exact odorants of fewer than 7% of sniffs from unseen mixtures. It builds on a key observation: the odorants of an ambiguous sniff can be inferred from the other sniffs of its food batch. Odor Belief Field (OBF) first pools unlabeled sniffs that share an odorant set with a hierarchical Dirichlet model and identifies each group from its images; a familiarity gate separates known from new batches, and an associative context captures cross-batch relations. Cortical Olfactory Reasoning (COR) then answers from the odor belief, its uncertainty, and the image. Extensive experiments show that SniffTrace achieves 86.3% accuracy with Qwen3.5-4B, 12.1 points above the best per-question model, and 76.0% on unseen mixtures, 15.2 points above the strongest baseline. Project page: https://empactlab.github.io/SniffQA/",
+        "authors": [
+          {
+            "authorId": null,
+            "name": "Li-Ke Liu"
+          },
+          {
+            "authorId": "2378875422",
+            "name": "Shriram Damodaran"
+          },
+          {
+            "authorId": "2041267381",
+            "name": "Soumyaratna Debnath"
+          },
+          {
+            "authorId": null,
+            "name": "Jia-Yi Sun"
+          },
+          {
+            "authorId": null,
+            "name": "Lin Wang"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.02438",
+          "CorpusId": 296716350
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.02438, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "ee83411f53f83ac8a2613c73d7132301bcf4ea0a",
+        "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work introduces SniffQA, to its knowledge the first benchmark for vision-olfaction-language (VOL) question answering, with 30K questions across 16 tasks on 4,596 images, each assigned real e-nose recordings of 111 food-odor mixtures, and proposes a novel bio-inspired approach, SniffTrace, for the perception bottleneck."
+        },
+        "url": "https://www.semanticscholar.org/paper/ee83411f53f83ac8a2613c73d7132301bcf4ea0a",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.02446": {
+      "cached_at": "2026-12-02T21:53:56.448444+00:00",
+      "data": {
+        "abstract": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD has two variants: WASD-Zero and WASD-Tune. In WASD-Zero, the agent reads and edits predicted futures once before and once during execution, without retraining. On LIBERO-Recover, it raises OpenWAM from 52.2% to 67.0% and Cosmos from 42.7% to 61.4%, matching oracle guidance with over 40 times fewer tokens than an agent harness. However, even with oracle guidance throughout execution, some failures remain unresolved, suggesting that guidance alone cannot compensate for missing specific execution skills. WASD-Tune therefore additionally incorporates automatically generated successful guided rollouts and a small amount of agent-generated skill data into post-training and calibrates the applicability of runtime guidance, reaching a state-of-the-art 71.8% and exceeding naive post-training (50.1%). Real-robot experiments further demonstrate the effectiveness of the approach. Project website: https://wasd-tasl.github.io/ .",
+        "authors": [
+          {
+            "authorId": null,
+            "name": "Xi Lin"
+          },
+          {
+            "authorId": null,
+            "name": "Zhi-Xu Li"
+          },
+          {
+            "authorId": null,
+            "name": "Wen-Qian Zhang"
+          },
+          {
+            "authorId": "2503049517",
+            "name": "Zheng-Hao Ni"
+          },
+          {
+            "authorId": "2591797050",
+            "name": "Da-Yong Fang"
+          },
+          {
+            "authorId": null,
+            "name": "Jia-Chen Li"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.02446",
+          "CorpusId": 296715088
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.02446, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "8e82e0d96503439c39e67e3fb19dd1651102aa00",
+        "title": "WASD: Writing Agents Steer Dreams",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "WASD is introduced, which steers a World Action Model by selectively rewriting its imagined future by selectively rewriting its imagined future, and additionally incorporates automatically generated successful guided rollouts and a small amount of agent-generated skill data into post-training and calibrates the applicability of runtime guidance."
+        },
+        "url": "https://www.semanticscholar.org/paper/8e82e0d96503439c39e67e3fb19dd1651102aa00",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.02456": {
+      "cached_at": "2026-12-02T21:53:09.361581+00:00",
+      "data": {
+        "abstract": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agent harnesses and inspect selected trajectories for acquisition failures. Our analysis shows that agents can reach the right resource yet fail to inspect the views or moments needed to answer the question. These findings point to evidence selection and observation coverage as practical targets for improving search agents and motivate examining acquisition behavior alongside answer quality. We will open-source the evaluation code soon. The benchmark dataset is available at https://huggingface.co/datasets/John1208/InSite-Bench.",
+        "authors": [
+          {
+            "authorId": "2591798060",
+            "name": "John Lau"
+          },
+          {
+            "authorId": "2591803719",
+            "name": "Zi-Heng Tan"
+          },
+          {
+            "authorId": null,
+            "name": "Chen-Yu Lu"
+          },
+          {
+            "authorId": "2591797886",
+            "name": "Sing-Wing Shu"
+          },
+          {
+            "authorId": "2591798626",
+            "name": "Ben Fei"
+          },
+          {
+            "authorId": null,
+            "name": "Qiu-Shi Sun"
+          },
+          {
+            "authorId": null,
+            "name": "Hao Zhu"
+          },
+          {
+            "authorId": null,
+            "name": "Qi-Feng Chen"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.02456",
+          "CorpusId": 296715706
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.02456, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "c1d1f7388d4015c7a565899668d97491dddd189e",
+        "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "It is shown that agents can reach the right resource yet fail to inspect the views or moments needed to answer the question, pointing to evidence selection and observation coverage as practical targets for improving search agents and motivate examining acquisition behavior alongside answer quality."
+        },
+        "url": "https://www.semanticscholar.org/paper/c1d1f7388d4015c7a565899668d97491dddd189e",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "title:acesearcher bootstrapping reasoning and search for llms via reinforced self play": {
       "cached_at": "2026-06-29T05:15:21.571589+00:00",
       "data": {
