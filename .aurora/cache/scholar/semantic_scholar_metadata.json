@@ -19933,6 +19933,71 @@
         "year": 2026
       }
     },
+    "arxiv:2612.04985": {
+      "cached_at": "2026-12-05T08:14:25.650658+00:00",
+      "data": {
+        "abstract": "Large language models (LLMs) exhibit increasingly complex reasoning and agentic capabilities, broadening their applicability to diverse real-world tasks. Their increasing model sizes and computational demands of inference make efficient deployment more challenging. Quantization enables efficient deployment by representing model weights and activations at lower numerical precision, but may degrade model quality. Effective quantization therefore requires balancing model quality and resource efficiency for the target hardware and workload. In this survey, we introduce a unified, design-oriented framework that characterizes the LLM quantization design space from three complementary perspectives: representation, optimization, and system. The representation perspective examines what is quantized and how tensors are transformed, partitioned, and encoded into low-bit formats. The optimization perspective investigates how quantization designs are selected or learned, encompassing calibration data, optimization objectives, adjustable variables and solution strategies. The system perspective examines how low-bit representations achieve practical execution efficiency through deployment integration, operator optimization, kernel implementation, and hardware support. By describing each method across all three perspectives, the framework provides a common design law for comparing design choices and assessing their implications for model quality and deployment efficiency. We then review evaluation metrics and benchmarks, discuss practical applications, and highlight challenges and future directions. We hope this survey serves as both a reference for existing quantization methods and a foundation for developing capable, efficient and deployable low-bit LLMs through joint algorithm and system design. The survey repository is available at https://github.com/DUT-General-AI-Lab/Awesome-LLM-Quantization.",
+        "authors": [
+          {
+            "authorId": "2269371004",
+            "name": "Hao-Tian Gao"
+          },
+          {
+            "authorId": "2316862070",
+            "name": "Feng Zhang"
+          },
+          {
+            "authorId": "2293659429",
+            "name": "Chang-Ya Li"
+          },
+          {
+            "authorId": "2363409414",
+            "name": "Guang-Hua Yu"
+          },
+          {
+            "authorId": "2593336561",
+            "name": "Yu-Tong Tian"
+          },
+          {
+            "authorId": "2108015607",
+            "name": "Xiao-Tong Zhang"
+          },
+          {
+            "authorId": "2259954614",
+            "name": "Hong Yu"
+          },
+          {
+            "authorId": "2316955553",
+            "name": "Han Liu"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.04985",
+          "CorpusId": 296895464
+        },
+        "fieldsOfStudy": [
+          "Mathematics",
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.04985, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "474ca79ebc530ea138cd76f9ea55a03a7354e4e0",
+        "title": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "A unified, design-oriented framework is introduced that characterizes the LLM quantization design space from three complementary perspectives: representation, optimization, and system, which provides a common design law for comparing design choices and assessing their implications for model quality and deployment efficiency."
+        },
+        "url": "https://www.semanticscholar.org/paper/474ca79ebc530ea138cd76f9ea55a03a7354e4e0",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "title:acesearcher bootstrapping reasoning and search for llms via reinforced self play": {
       "cached_at": "2026-06-29T05:15:21.571589+00:00",
       "data": {
