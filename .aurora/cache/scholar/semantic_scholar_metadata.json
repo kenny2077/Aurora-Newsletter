@@ -19998,6 +19998,58 @@
         "year": 2026
       }
     },
+    "arxiv:2612.06258": {
+      "cached_at": "2026-12-06T07:58:56.711225+00:00",
+      "data": {
+        "abstract": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78 constraint types from the instructions for comparison on a common scale. Reasoning directives and in-context examples are rare, while unsolvable instructions are nearly absent. To address these gaps, we introduce PLAIDEval, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable. A synthetic pipeline generates each instruction together with its verifiers and a hardening filter selects the final items. On the 1,300 items outside Unsolvable, the best frontier model scores .37 and the best local model scores .25 STRICT (items passing all verifiers), compared with .70-.95 on existing benchmarks, and models fail most on the gap splits. We release the benchmark and verifiers under the Apache 2.0 license at https://github.com/IBM/PLAIDEval.",
+        "authors": [
+          {
+            "authorId": "144063596",
+            "name": "Sara Rosenthal"
+          },
+          {
+            "authorId": "2298938126",
+            "name": "Siva Sankalp Patel"
+          },
+          {
+            "authorId": "3468202",
+            "name": "Kshitij P. Fadnis"
+          },
+          {
+            "authorId": "1666248581",
+            "name": "Sadhana Kumaravel"
+          },
+          {
+            "authorId": "2283769527",
+            "name": "Danish Contractor"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.06258",
+          "CorpusId": 296983029
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.06258, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "65a0d0d935af6948e5ba29630a3d3d7516ffa968",
+        "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "PLAIDEval is introduced, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable, where the best frontier model scores .37 and the best local model scores .25 STRICT (items passing all verifiers), compared with .70-.95 on existing benchmarks, and models fail most on the gap splits."
+        },
+        "url": "https://www.semanticscholar.org/paper/65a0d0d935af6948e5ba29630a3d3d7516ffa968",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "title:acesearcher bootstrapping reasoning and search for llms via reinforced self play": {
       "cached_at": "2026-06-29T05:15:21.571589+00:00",
       "data": {
