@@ -15,10 +15,10 @@
   },
   "repo_learning:github_search": {
     "failed_runs": 0,
-    "ok_runs": 149,
+    "ok_runs": 150,
     "quality_score": 10.0,
     "rate_limited_runs": 0,
-    "runs": 149
+    "runs": 150
   },
   "repo_learning:static": {
     "failed_runs": 0,
@@ -29,10 +29,10 @@
   },
   "scholar:arxiv": {
     "failed_runs": 21,
-    "ok_runs": 128,
-    "quality_score": 8.59,
+    "ok_runs": 129,
+    "quality_score": 8.6,
     "rate_limited_runs": 0,
-    "runs": 149
+    "runs": 150
   },
   "scholar:dry_run": {
     "failed_runs": 0,
@@ -50,10 +50,10 @@
   },
   "scholar:openreview": {
     "failed_runs": 0,
-    "ok_runs": 149,
+    "ok_runs": 150,
     "quality_score": 10.0,
     "rate_limited_runs": 0,
-    "runs": 149
+    "runs": 150
   },
   "scholar:static": {
     "failed_runs": 0,
@@ -85,17 +85,17 @@
   },
   "tech_news:github_releases": {
     "failed_runs": 6,
-    "ok_runs": 143,
+    "ok_runs": 144,
     "quality_score": 9.6,
     "rate_limited_runs": 0,
-    "runs": 149
+    "runs": 150
   },
   "tech_news:hackernews": {
     "failed_runs": 0,
-    "ok_runs": 149,
+    "ok_runs": 150,
     "quality_score": 10.0,
     "rate_limited_runs": 0,
-    "runs": 149
+    "runs": 150
   },
   "tech_news:reddit": {
     "failed_runs": 17,
@@ -106,10 +106,10 @@
   },
   "tech_news:rss": {
     "failed_runs": 0,
-    "ok_runs": 149,
+    "ok_runs": 150,
     "quality_score": 10.0,
     "rate_limited_runs": 0,
-    "runs": 149
+    "runs": 150
   },
   "tech_news:static": {
     "failed_runs": 0,
@@ -134,9 +134,9 @@
   },
   "unified_digest:unified_sources": {
     "failed_runs": 0,
-    "ok_runs": 150,
+    "ok_runs": 151,
     "quality_score": 10.0,
     "rate_limited_runs": 0,
-    "runs": 150
+    "runs": 151
   }
 }
