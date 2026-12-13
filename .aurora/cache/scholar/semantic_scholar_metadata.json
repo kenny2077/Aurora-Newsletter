@@ -20050,6 +20050,115 @@
         "year": 2026
       }
     },
+    "arxiv:2612.16773": {
+      "cached_at": "2026-12-13T13:44:38.195810+00:00",
+      "data": {
+        "abstract": "Multi-UAV wildfire suppression at the wildland-urban interface demands context-aware protection of critical infrastructure under dynamic, multi-front threats. Optimization-driven and learning-based schedulers rely on numerical objectives and cannot interpret wildfire-event semantics, a limitation we term cognitive rigidity. Current LLM-augmented UAV systems, while capable of semantic reasoning, are mostly open-loop and lack structured interfaces between reasoning and execution. We propose CogScheduler, a neuro-symbolic framework coupling an LLM-in-the-loop agent and a mathematical scheduler within a closed-loop Perceive-Think-Act-Reflect cycle. Upon cognitive triggers, a commander UAV encodes fleet observations of emergent wildfire events and infrastructure relations into a Semantic-Topo-Metric Representation (STMR). Using STMR, the LLM prioritizes an event and selects UAVs for assignment. Its outputs are converted into bounded utility modulation rather than direct motion commands. The mathematical planner uses the modulated utility to compute paths under kinematic and capacity constraints. At each re-trigger, scene updates and short-term memory enable reassessment and correction. Experiments across varying spread rates and 14 LLM backbones show substantial improvements in critical fire coverage and critical fire containment over the baseline, with no trigger-free regression. Ablations validate STMR, feedback, and bounded modulation. Code is available at https://zhicongsun.github.io/cogscheduler.",
+        "authors": [
+          {
+            "authorId": "2354154706",
+            "name": "Zhi-Cong Sun"
+          },
+          {
+            "authorId": "2354174800",
+            "name": "Jacqueline Lo"
+          },
+          {
+            "authorId": "49268157",
+            "name": "Jin-Xing Hu"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.16773",
+          "CorpusId": 297521303
+        },
+        "fieldsOfStudy": [
+          "Computer Science",
+          "Engineering"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.16773, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "3b33251da59298cf7ce1d311aae70b987c77f53a",
+        "title": "CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "CogScheduler is proposed, a neuro-symbolic framework coupling an LLM-in-the-loop agent and a mathematical scheduler within a closed-loop Perceive-Think-Act-Reflect cycle, showing substantial improvements in critical fire coverage and critical fire containment over the baseline, with no trigger-free regression."
+        },
+        "url": "https://www.semanticscholar.org/paper/3b33251da59298cf7ce1d311aae70b987c77f53a",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.17336": {
+      "cached_at": "2026-12-13T13:44:40.337882+00:00",
+      "data": {
+        "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
+        "authors": [
+          {
+            "authorId": "2327307175",
+            "name": "Cheng-De Fan"
+          },
+          {
+            "authorId": "2593589250",
+            "name": "Mian-Heng Shan"
+          },
+          {
+            "authorId": "2284980521",
+            "name": "Ming-Lun Lee"
+          },
+          {
+            "authorId": "2714371",
+            "name": "Kun-Ru Wu"
+          },
+          {
+            "authorId": "2327049600",
+            "name": "Yu-Chee Tseng"
+          },
+          {
+            "authorId": "2371149142",
+            "name": "Yao-Chih Lee"
+          },
+          {
+            "authorId": "2213332546",
+            "name": "Jia-Bin Huang"
+          },
+          {
+            "authorId": "2327046323",
+            "name": "Yu-Lun Liu"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.17336",
+          "CorpusId": 297521843
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.17336, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "3b506ef524e9d6961d28cd32d1b25b0f57783a5a",
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Experiments on edits to actions, interactions, and physical events show that the agentic framework for text-driven video motion editing improves edit accuracy and preservation compared with open video editors and commercial video generation models."
+        },
+        "url": "https://www.semanticscholar.org/paper/3b506ef524e9d6961d28cd32d1b25b0f57783a5a",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "title:acesearcher bootstrapping reasoning and search for llms via reinforced self play": {
       "cached_at": "2026-06-29T05:15:21.571589+00:00",
       "data": {
