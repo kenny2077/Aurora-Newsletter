@@ -20159,6 +20159,59 @@
         "year": 2026
       }
     },
+    "arxiv:2612.27113": {
+      "cached_at": "2026-12-18T05:45:30.444105+00:00",
+      "data": {
+        "abstract": "Many high-stakes prediction problems produce an output that is not a single number but a trajectory, such as the recovery curve of a patient, the movement of the stock market, or the progression of the solar cycle. The measured features arrive in groups, are noisy, and contain only a few signals that actually drive the trajectory. To this end, we propose TRACE (TRajectory-Aligned Coupled Encoder), which selects the discriminative feature groups that recover the entire correlated response. Our pipeline consists of a teacher network that encodes the trajectory, a group-sparse student network that selects and encodes feature groups, and a shared decoder that recovers the full curve. To capture cross-visit dependence we use a covariance-weighted loss, together with a cross-fitted AIPW target for missing data. To our knowledge, this is the first method to make group selection against a correlated trajectory both provable and missingness-aware. We prove a finite-sample budget-oracle excess-risk bound, a deterministic alignment-to-reconstruction bound, and a population double-robustness guarantee for the group-selection objective under a fixed affine teacher. Experiments on simulations, a real-world Long COVID cohort, and the sunspot benchmark emphasize both the value of group-structured trajectory selection and the evaluation design of TRACE. Code is available at https://github.com/JingWang-RU/ICDM2026_Feature-Selection-for-Trajectory-Inference.",
+        "authors": [
+          {
+            "authorId": "2355967654",
+            "name": "Jing Wang"
+          },
+          {
+            "authorId": "2359219538",
+            "name": "Jie Shen"
+          },
+          {
+            "authorId": "2355335472",
+            "name": "Sayantan Kumar"
+          },
+          {
+            "authorId": "2455446833",
+            "name": "Misaki Matsuura"
+          },
+          {
+            "authorId": "2284338314",
+            "name": "Jeremy C. Weiss"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.27113",
+          "CorpusId": 297773964
+        },
+        "fieldsOfStudy": [
+          "Computer Science",
+          "Mathematics"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.27113, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "018bafc2d4ad1dd14facea93c611be079cf11ac3",
+        "title": "Feature Selection for Trajectory Inference",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work proposes TRACE (TRajectory-Aligned Coupled Encoder), which selects the discriminative feature groups that recover the entire correlated response, and is the first method to make group selection against a correlated trajectory both provable and missingness-aware."
+        },
+        "url": "https://www.semanticscholar.org/paper/018bafc2d4ad1dd14facea93c611be079cf11ac3",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "title:acesearcher bootstrapping reasoning and search for llms via reinforced self play": {
       "cached_at": "2026-06-29T05:15:21.571589+00:00",
       "data": {
