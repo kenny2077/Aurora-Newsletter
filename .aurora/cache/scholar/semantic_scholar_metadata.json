@@ -20159,6 +20159,108 @@
         "year": 2026
       }
     },
+    "arxiv:2612.21514": {
+      "cached_at": "2026-12-19T05:36:53.569312+00:00",
+      "data": {
+        "abstract": "Black-box optimization often relies on handcrafted heuristics, while learning-based optimizers seek to reduce this dependence by transferring search experience across problems. However, these optimizers fail to generalize reliably across problem classes. Improving generalization calls for broader training experience and greater model capacity, yet existing architectures constrain efficient scaling. To address this limitation, we introduce the Optimization Foundation Model (OFM), a 0.5B-parameter optimizer. OFM combines population and temporal attention in a generation-causal architecture, enabling efficient parallel supervision across search steps. We pre-train OFM on 5M trajectories from 50K synthetic problems and refine it through reinforcement learning using objective feedback. OFM achieves the best average rank across synthetic benchmarks and real-world applications, with strong performance on high-dimensional benchmarks through coordinate grouping. Scaling experiments show consistent gains as model size and pre-training data increase. These findings suggest that jointly scaling training experience and model capacity offers a promising way to learn a general-purpose optimizer.",
+        "authors": [
+          {
+            "authorId": "2450922192",
+            "name": "Yi-Chen Li"
+          },
+          {
+            "authorId": "2298716632",
+            "name": "Zhi-Yao Zhang"
+          },
+          {
+            "authorId": "2364294020",
+            "name": "Jian Yao"
+          },
+          {
+            "authorId": "2267908970",
+            "name": "Xing-Yu Wu"
+          },
+          {
+            "authorId": "2257371230",
+            "name": "Kay Chen Tan"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.21514",
+          "CorpusId": 297699574,
+          "DOI": "10.48550/arxiv.2612.21514"
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.21514, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": "CCBY",
+          "status": "GREEN",
+          "url": "https://arxiv.org/pdf/2612.21514"
+        },
+        "paperId": "68ec00886187e71be14448fb5e0583fef83b7025",
+        "title": "OFM: A Foundation Model for Black-Box Optimization",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "The Optimization Foundation Model is introduced, a 0.5B-parameter optimizer that combines population and temporal attention in a generation-causal architecture, enabling efficient parallel supervision across search steps and suggesting that jointly scaling training experience and model capacity offers a promising way to learn a general-purpose optimizer."
+        },
+        "url": "https://www.semanticscholar.org/paper/68ec00886187e71be14448fb5e0583fef83b7025",
+        "venue": "arXiv.org",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.26500": {
+      "cached_at": "2026-12-19T05:36:51.437644+00:00",
+      "data": {
+        "abstract": "Deep-learning-based receivers have emerged as a promising approach for coping with the increasing complexity of wireless communication systems. However, their practical deployment remains challenging due to the dynamic nature of wireless channels and the tight latency, computational, and energy constraints of communication hardware. While recent studies have proposed online learning mechanisms for adapting neural receivers to changing channel conditions, most approaches rely on iterative gradient-based optimization that are unrealistic for deployment and real-time operation. In this work, we present an embedded demonstration of a real-time continuously adaptive deep-learning-based wireless receiver. Building on recent advances in Bayesian online learning, we cast receiver adaptation as a tracking problem in parameter space and design lightweight online learning via single-step streaming updates. We implement the resulting methodology on an IEEE 802.11g WiFi receiver deployed over a low-cost software-defined radio (SDR) platform, where a compact convolutional neural network augments an analytical channel equalizer and is continuously adapted using information extracted from standard WiFi packets. To enable practical deployment, we develop protocol-aware self-supervised learning mechanisms tailored to WiFi transmissions and introduce a compact Bayesian adaptation rule suitable for embedded operation. Experimental results show rapid online adaptation latencies while maintaining reliable communication performance under varying channel conditions. Specifically, at 10% block error rate, our SDR receiver achieves signal-to-noise ratio improvement of 1.5 dB compared to gradient-based adaptation and 6.33 dB relative to conventional equalization in 64-QAM, while continuously training with load of 20 packets per second.",
+        "authors": [
+          {
+            "authorId": "71114045",
+            "name": "N. Glazer"
+          },
+          {
+            "authorId": "2598271966",
+            "name": "Gal Francis"
+          },
+          {
+            "authorId": "2598272407",
+            "name": "Gur Masury"
+          },
+          {
+            "authorId": "1734023",
+            "name": "Nir Shlezinger"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.26500",
+          "CorpusId": 297773641
+        },
+        "fieldsOfStudy": [
+          "Engineering",
+          "Mathematics"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.26500, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "aa45ae414256f06f933c69d96ba16cf72562bb42",
+        "title": "Real-Time Adaptive Deep WiFi Receiver: Rapid Online Learning on SDRs",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work develops protocol-aware self-supervised learning mechanisms tailored to WiFi transmissions and introduces a compact Bayesian adaptation rule suitable for embedded operation, and shows rapid online adaptation latencies while maintaining reliable communication performance under varying channel conditions."
+        },
+        "url": "https://www.semanticscholar.org/paper/aa45ae414256f06f933c69d96ba16cf72562bb42",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "arxiv:2612.27113": {
       "cached_at": "2026-12-18T05:45:30.444105+00:00",
       "data": {

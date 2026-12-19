@@ -2,14 +2,6 @@
   "runs": [
     {
       "blockers": [],
-      "checked_at": "2026-12-02T21:55:18.736259+00:00",
-      "clean": true,
-      "mode": "unified_digest",
-      "run_id": "run-20261202T215236Z",
-      "warnings": []
-    },
-    {
-      "blockers": [],
       "checked_at": "2026-12-04T01:21:57.875259+00:00",
       "clean": true,
       "mode": "unified_digest",
@@ -123,7 +115,19 @@
         "llm_json_failures",
         "deterministic_fallbacks"
       ]
+    },
+    {
+      "blockers": [],
+      "checked_at": "2026-12-19T05:37:57.254425+00:00",
+      "clean": true,
+      "mode": "unified_digest",
+      "run_id": "run-20261219T053528Z",
+      "warnings": [
+        "llm_failed_calls",
+        "llm_json_failures",
+        "deterministic_fallbacks"
+      ]
     }
   ],
-  "updated_at": "2026-12-18T05:47:49.303537+00:00"
+  "updated_at": "2026-12-19T05:37:57.254485+00:00"
 }
