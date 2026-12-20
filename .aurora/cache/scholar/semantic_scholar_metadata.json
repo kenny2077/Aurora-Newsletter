@@ -20314,6 +20314,496 @@
         "year": 2026
       }
     },
+    "arxiv:2612.27335": {
+      "cached_at": "2026-12-20T05:30:11.503112+00:00",
+      "data": {
+        "abstract": "As large language models (LLMs) scale, multimodal contexts and reasoning chains grow longer. Shared weights dominate static costs, while sequential decoding and growing key-value (KV) caches drive per-request costs. To lower these costs, model compression reduces weight storage or computation offline, while inference acceleration cuts computation and memory traffic at runtime. Most surveys treat the two paradigms separately. Even those covering both offer limited guidance on three questions. When should practitioners choose model compression or inference acceleration? How can they preserve key capabilities? How can they combine methods to improve end-to-end efficiency? To answer these questions, we survey both paradigms from a unified deployment perspective. First, we develop a request-level latency and memory framework linking serving systems to nine method families: quantization, pruning, distillation, low-rank decomposition, efficient architectures, prompt and visual-token compression, KV-cache optimization, speculative decoding, and adaptive computation. Drawing on text and multimodal benchmarks, we show how architecture, batch size, context length, and modality shift bottlenecks and affect end-to-end gains. Second, we explain why stable averages can mask sharp declines in multi-step reasoning, long-range recall, and visual perception. We review safeguards including sensitive-unit protection, nonuniform budget allocation at six levels, error repair, exact verification, and fine-grained testing. Third, we synthesize reported results and mechanism-based assessments in an interaction matrix showing when combinations may amplify speedups, restore accuracy, yield diminishing returns, compound errors, or cause system conflicts. Finally, we derive a four-step deployment workflow for five serving scenarios and outline four open research directions.",
+        "authors": [
+          {
+            "authorId": "2346467166",
+            "name": "Wei-Zhong Huang"
+          },
+          {
+            "authorId": "2109387045",
+            "name": "Yue-Xiao Ma"
+          },
+          {
+            "authorId": "51056401",
+            "name": "Xia-Wu Zheng"
+          },
+          {
+            "authorId": "2335443857",
+            "name": "Liu-Juan Cao"
+          },
+          {
+            "authorId": "2297667596",
+            "name": "Rong-Rong Ji"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.27335",
+          "CorpusId": 298116332
+        },
+        "fieldsOfStudy": [
+          "Computer Science",
+          "Mathematics"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.27335, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "bc2e8ba2e36187b6e06cf1b1f65a9df22ab79b05",
+        "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "A request-level latency and memory framework linking serving systems to nine method families linking serving systems to nine method families, and explains why stable averages can mask sharp declines in multi-step reasoning, long-range recall, and visual perception."
+        },
+        "url": "https://www.semanticscholar.org/paper/bc2e8ba2e36187b6e06cf1b1f65a9df22ab79b05",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.28804": {
+      "cached_at": "2026-12-20T05:30:00.354744+00:00",
+      "data": {
+        "abstract": "World-action models (WAMs) enable robots to anticipate action outcomes but typically process closed-loop feedback in independent steps. This necessitates repeated image encoding and trajectory optimization, making frequent correction computationally expensive. By contrast, biological sensorimotor control efficiently combines sensory coding with internal prediction for adaptive behavior. Inspired by this, we propose SpikeWAM, a novel spiking world-action model for efficient goal-reaching under tight computational budgets. Our key idea is a coupled spiking forward-inverse architecture, where a goal-conditioned inverse module proposes an initial action sequence and a recurrent forward predictor evaluates candidates via independent latent rollouts. To refine these proposals, we introduce Spike Population Search (SPS), which leverages first-spike sampling and comparison-driven membrane updates to reoptimize the unexecuted plan over a shrinking horizon with a constant search budget. To minimize overhead, a training-free sigma-delta conversion of the frozen visual encoder enables incremental perception by reusing computation across observations. On four LeWM goal-reaching tasks, SpikeWAM achieves 95.8% to 100% success, outperforming the default LeWM planner by 10.0 to 31.0 percentage points while reducing imagined transitions by 43.9x and modelled energy by 581x (13.4 mJ per episode). On the multi-object OGBench-Scene, it exceeds a retrained LeWM by 8.3 points on goal-changing states at 443x lower energy. Under a ten-step observation delay, it maintains 92.8% to 93.6% success on PushT and Reacher, versus at most 9.6% and 50.8% without a world model. Project page: https://empactlab.github.io/SpikeWAM",
+        "authors": [
+          {
+            "authorId": "2366609385",
+            "name": "Zi-Nan Liu"
+          },
+          {
+            "authorId": "2546275080",
+            "name": "Zhao-Lin Men"
+          },
+          {
+            "authorId": "2601985483",
+            "name": "Cheng-Bo Yan"
+          },
+          {
+            "authorId": "2296400470",
+            "name": "Qiu-Tian Li"
+          },
+          {
+            "authorId": null,
+            "name": "Ya-Wei Li"
+          },
+          {
+            "authorId": "2239059415",
+            "name": "Cheston Tan"
+          },
+          {
+            "authorId": "2601665620",
+            "name": "Lin Wang"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.28804",
+          "CorpusId": 298115700
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.28804, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "28438a2194f6fd8c7b647086799d9d052904a348",
+        "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "The key idea is a coupled spiking forward-inverse architecture, where a goal-conditioned inverse module proposes an initial action sequence and a recurrent forward predictor evaluates candidates via independent latent rollouts, which leverages first-spike sampling and comparison-driven membrane updates to reoptimize the unexecuted plan over a shrinking horizon with a constant search budget."
+        },
+        "url": "https://www.semanticscholar.org/paper/28438a2194f6fd8c7b647086799d9d052904a348",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.28911": {
+      "cached_at": "2026-12-20T05:29:32.024170+00:00",
+      "data": {
+        "abstract": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one submitted trial averages 83.4% across domains on all 278 $\\tau$-Voice v1 tasks. Offline, adding a Qwen3-Omni-30B-A3B-Instruct branch (ALICE-Omni) averages 74.3% across MMAU, MMAR, and MMSU and reaches 52.2% on AudioMC. ALICE Memory Fast runs on CPU with zero online LLM calls (26.5 ms p50), reaching 77.08% on LoCoMo10 with GPT-4o-mini and 81.23% with GPT-4.1-mini. In live trials, ALICE passes all 40 proactive cases compared with 45.0% for a matched ablation. ALICE TTS raises trilingual emotion2vec+ accuracy from 5.0-17.9% to 68.1-82.1% and lifts Chinese and English CV3-Eval Omni emotion accuracy by 12.7 and 8.7 pp, keeping untagged cloning similarity within 0.005 of stock. The Apache-2.0 runtime is on GitHub (https://github.com/kkcc-1/Alicization) and non-commercial speech weights are on Hugging Face (https://huggingface.co/kkcc-x/Alice-Live).",
+        "authors": [
+          {
+            "authorId": "2601657545",
+            "name": "Project Alicization Team Xiangxiang Ji"
+          },
+          {
+            "authorId": "150961491",
+            "name": "Chang Zeng"
+          },
+          {
+            "authorId": "2298950775",
+            "name": "Xuan Shi"
+          },
+          {
+            "authorId": "2596738007",
+            "name": "Jun-Qing Ma"
+          },
+          {
+            "authorId": "2176834016",
+            "name": "Chuan-Bo Hua"
+          },
+          {
+            "authorId": "2504131975",
+            "name": "Xue-Hao Yang"
+          },
+          {
+            "authorId": "2601840715",
+            "name": "Jun Liu"
+          },
+          {
+            "authorId": "2362355300",
+            "name": "Xiao-Long Lin"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.28911",
+          "CorpusId": 298117082
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.28911, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "c09a30ca000ad9b723303385b72597345a2aa93c",
+        "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP)."
+        },
+        "url": "https://www.semanticscholar.org/paper/c09a30ca000ad9b723303385b72597345a2aa93c",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.28978": {
+      "cached_at": "2026-12-20T05:30:06.990531+00:00",
+      "data": {
+        "abstract": "Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies hinder comparing policy force integration. We introduce ForceLab, an eight-task simulation benchmark spanning stable holding, contact sensing and regulation, constrained assembly, and sustained sliding contact. It unifies visual, force/torque, and action interfaces with matched demonstrations, training budgets, and evaluation. We compare force encoding and fusion architectures and study the role of force history. On four representative tasks, force-aware mixture-of-experts fusion yields the highest mean success and best contact-process metrics. With a fixed architecture, multi-step force inputs boost eight-task mean success by 11.50 percentage points (pp) over a single step. For Diffusion Policy, a vision-action policy, and GR00T N1.7, a vision-language-action model, this setup raises eight-task mean success by 24.38 and 23.50 pp over force-free baselines, respectively. Our findings guide force-aware policy design, and ForceLab offers a reusable testbed to explore and evaluate force integration under diverse contact conditions. The benchmark and code are publicly available at https://github.com/Linqi-Han/ForceLab.",
+        "authors": [
+          {
+            "authorId": "2441894878",
+            "name": "Lin-Qi Han"
+          },
+          {
+            "authorId": "2360327436",
+            "name": "Yi-Fu Yuan"
+          },
+          {
+            "authorId": "2442880552",
+            "name": "Yao-Ting Huang"
+          },
+          {
+            "authorId": "2357220041",
+            "name": "Shuo-Heng Zhang"
+          },
+          {
+            "authorId": "2383129593",
+            "name": "Xian-Ze Yao"
+          },
+          {
+            "authorId": "2601923329",
+            "name": "Jia-Rui He"
+          },
+          {
+            "authorId": "2499634260",
+            "name": "Cheng-Wen Li"
+          },
+          {
+            "authorId": "2209966044",
+            "name": "Peng-Yi Li"
+          },
+          {
+            "authorId": "31190626",
+            "name": "Hongyao Tang"
+          },
+          {
+            "authorId": "2256046812",
+            "name": "Yan Zheng"
+          },
+          {
+            "authorId": "2334489312",
+            "name": "Jian-Ye Hao"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.28978",
+          "CorpusId": 298116412
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.28978, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "b0077bf21697a06943fc2a6f110df134b6e5adc0",
+        "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work introduces ForceLab, an eight-task simulation benchmark spanning stable holding, contact sensing and regulation, constrained assembly, and sustained sliding contact that unifies visual, force/torque, and action interfaces with matched demonstrations, training budgets, and evaluation."
+        },
+        "url": "https://www.semanticscholar.org/paper/b0077bf21697a06943fc2a6f110df134b6e5adc0",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.29149": {
+      "cached_at": "2026-12-20T05:29:55.977141+00:00",
+      "data": {
+        "abstract": "Language models are increasingly used to create and revise teaching material, and it is often claimed in general terms that AI makes mistakes. How often it does, however, depends on the model and its configuration, and the quality of the resulting material is rarely measured systematically, especially in German. This paper presents MIRA-MINT, an open benchmark of 280 reviewed items for mathematics, physics, chemistry and biology in grades 7 to 10. Five task types cover creating learning tasks, explaining concepts, diagnosing student misconceptions, detecting false or outdated statements in textbook passages, and judging whether a task matches a learning objective. Open-ended outputs are scored by a panel of three judge models from different providers against item-specific criteria; the panel is validated against human ratings and an error-injection test. Ten models are evaluated without access to external sources, from models running on a laptop to commercial frontier models. Error rates differ markedly between models: commercial models fully solve 96 to 100% of the passages with false or outdated statements, local models 60 to 94%, although the best local model matches the commercial ones on misconception feedback. The validation further shows that rubric levels near the ceiling are unstable even for a single human rater, that a judge rubric contradicting the task can silently distort results, and that correctness ratings favour shorter answers. Data, code and all model outputs are released at https://github.com/stefanpietrusky/mira-mint and https://huggingface.co/datasets/pietrusky/mira-mint.",
+        "authors": [
+          {
+            "authorId": "92290030",
+            "name": "Stefan Pietrusky"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.29149",
+          "CorpusId": 298116281
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.29149, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "51e1b665b7c1a617c58b0d7f1208f1a11600d9d4",
+        "title": "MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": null
+        },
+        "url": "https://www.semanticscholar.org/paper/51e1b665b7c1a617c58b0d7f1208f1a11600d9d4",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.29311": {
+      "cached_at": "2026-12-20T05:30:09.242458+00:00",
+      "data": {
+        "abstract": "Adaptive optimizers like Adam are very effective for model training, adaptively adjusting the learning rate for each learnable parameter using first- and second-order gradient statistics. However, storing these moments substantially increases the memory footprint. Existing memory-efficient optimizers aim at preserving Adam's optimizer state representation and quantizing the first- and second-order moments independently. However, these raw moments are unbounded and prone to outliers, thus requiring more elaborate and memory-intensive quantization schemes. We pose a different question: instead of improving how Adam's existing optimizer state can be quantized, can the optimizer state itself be reparameterized to be more amenable to quantization? To this end, we derive a new scale-normalized reformulation of Adam in ReAdam by separating the optimizer state into (i) a gradient scale and (ii) a normalized quantity corresponding directly to Adam's effective update. We establish that the square root of the second moment is a particularly effective choice for the scale. ReAdam is an equivalent reformulation of Adam using these two new optimizer coordinates, that are much more compression-friendly compared to the raw moments of Adam. ReAdam performs on par with existing low-bit optimizers across multiple benchmarks and modalities (text, speech, and vision), while also reducing optimizer-state memory usage by 5.3% (relative). Code for ReAdam is available here: https://github.com/Darshan7575/bitsandbytes.",
+        "authors": [
+          {
+            "authorId": "2261389072",
+            "name": "Darshan Prabhu"
+          },
+          {
+            "authorId": "1746807",
+            "name": "Dan Jurafsky"
+          },
+          {
+            "authorId": "144859542",
+            "name": "P. Jyothi"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.29311",
+          "CorpusId": 298115858
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.29311, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "0083c38fb5cb3e6a7bf635c8a03e12a63abd7bae",
+        "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "ReAdam is an equivalent reformulation of Adam using these two new optimizer coordinates, that are much more compression-friendly compared to the raw moments of Adam, and performs on par with existing low-bit optimizers across multiple benchmarks and modalities."
+        },
+        "url": "https://www.semanticscholar.org/paper/0083c38fb5cb3e6a7bf635c8a03e12a63abd7bae",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.29327": {
+      "cached_at": "2026-12-20T05:29:58.107075+00:00",
+      "data": {
+        "abstract": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is post-trained with DPO and GRPO, then refined through inference-time Group Relative Context Optimization (GRCO). On the full benchmark, GPT-5.6 Luna (high) leads with an Overall score of 71.4. WellLog-LLM-27B reaches 66.9, on par with one of the strongest open-weight models, the 763B DeepSeek V4.1 Flash, with 28x fewer parameters, and WellLog-LLM-7B comes within one point of it with 109x fewer. Both surpass the 1T-parameter Kimi-K2.6 and are on par with or better than the closed-source Gemini 2.5 Pro, and WellLog-LLM-3.7B is on par with Kimi-K2.6. Post-training raises the Overall score of every backbone by 9 to 11 points. Project page: https://welllogbench.com/ Petrophys: https://welllogbench.com/petrophys/ Hugging Face: https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench",
+        "authors": [
+          {
+            "authorId": "2573649013",
+            "name": "S. Shikhar"
+          },
+          {
+            "authorId": "2478816757",
+            "name": "Ming-Xiang Lee"
+          },
+          {
+            "authorId": "2526314865",
+            "name": "Z. Kabashev"
+          },
+          {
+            "authorId": "49034704",
+            "name": "J. Lahoud"
+          },
+          {
+            "authorId": "2456704505",
+            "name": "S. Bharadwaj"
+          },
+          {
+            "authorId": "2311888768",
+            "name": "S. Sahu"
+          },
+          {
+            "authorId": "22171629",
+            "name": "O. Pandit"
+          },
+          {
+            "authorId": "2266474905",
+            "name": "Martin Tak\u00e1c"
+          },
+          {
+            "authorId": "3288214",
+            "name": "R. Anwer"
+          },
+          {
+            "authorId": "2083448524",
+            "name": "F. Castanedo"
+          },
+          {
+            "authorId": "2601654085",
+            "name": "Hisham Cholakkal Mohamed Bin Zayed University of Artifici Intelligence"
+          },
+          {
+            "authorId": "2601653767",
+            "name": "Inception"
+          },
+          {
+            "authorId": "2601653769",
+            "name": "Uae"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.29327",
+          "CorpusId": 298116289
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.29327, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "7004064051e7d36f996350739578409106c0d935",
+        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+        "tldr": null,
+        "url": "https://www.semanticscholar.org/paper/7004064051e7d36f996350739578409106c0d935",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.29330": {
+      "cached_at": "2026-12-20T05:30:02.484165+00:00",
+      "data": {
+        "abstract": "Flow policies model multimodal actions and scale to generalist robot control, but optimizing them with online reinforcement learning remains costly in both interaction data and multi-step generation. Prior methods tilt the flow toward high-value actions or edit its samples, yet an action with low current value is still worth generating if an edit moves it into a high-value region. We introduce Steerable Flow Editing (SFEdit), which accounts for this by deriving both the tilt and the edit from a single proximal policy-improvement objective. A Wasserstein-smoothed KL regularizer yields an exact tilt-transport factorization: the flow favors actions by the value attainable after correction, net of the movement cost, and a proximal map performs the correction. The scaled proximal displacement provides the actor learning signal, and the same map determines the actions used for interaction and critic backups. We realize the resulting tilt through adjoint matching and introduce iQAM, an integrating-factor discretization that reduces the degradation of few-step learning without additional vector-Jacobian products. On 50 OGBench tasks across ten domains, SFEdit sets the state of the art with the highest final aggregate success online and in offline-to-online training on seven domains. On two fine-grained real-robot manipulation tasks, it nearly triples the success of a frozen $\\pi_{0.5}$ policy within 45 minutes of online training. Project page: https://wkguo.github.io/SFEdit",
+        "authors": [
+          {
+            "authorId": "2363566557",
+            "name": "Wen-Kai Guo"
+          },
+          {
+            "authorId": "2274572781",
+            "name": "Zi-Wei Wang"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.29330",
+          "CorpusId": 298117403
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.29330, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "7e6f74802d4e67023a739bc99a9a5fffeefc0cc4",
+        "title": "Flow Policy Optimization with Steerable Editing",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Steerable Flow Editing (SFEdit), an integrating-factor discretization that reduces the degradation of few-step learning without additional vector-Jacobian products, and iQAM, an integrating-factor discretization that reduces the degradation of few-step learning without additional vector-Jacobian products are introduced."
+        },
+        "url": "https://www.semanticscholar.org/paper/7e6f74802d4e67023a739bc99a9a5fffeefc0cc4",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.29416": {
+      "cached_at": "2026-12-20T05:30:04.732797+00:00",
+      "data": {
+        "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",
+        "authors": [
+          {
+            "authorId": "2591227995",
+            "name": "Aditya N. Singh"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.29416",
+          "CorpusId": 298117631
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.29416, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "70917c92af76a4cc538967d8f993f64c9cc9feb5",
+        "title": "Executable annotations of SAE features",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work shows that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context, and annotates every feature of three GemmaScope dictionaries by learning this monotone linear threshold function (LTF) over (offset, token) literals, and evaluating it directly as a per-token detector on held-out text."
+        },
+        "url": "https://www.semanticscholar.org/paper/70917c92af76a4cc538967d8f993f64c9cc9feb5",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "title:acesearcher bootstrapping reasoning and search for llms via reinforced self play": {
       "cached_at": "2026-06-29T05:15:21.571589+00:00",
       "data": {
