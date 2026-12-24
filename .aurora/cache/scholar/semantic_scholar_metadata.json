@@ -20804,6 +20804,106 @@
         "year": 2026
       }
     },
+    "arxiv:2612.32834": {
+      "cached_at": "2026-12-24T06:33:19.252119+00:00",
+      "data": {
+        "abstract": "Structured pruning offers hardware-agnostic acceleration for Large Language Models (LLMs) but typically degrades performance by strictly adhering to the original static sequential execution graph. In this paper, we challenge this rigidity with LoopPrune, an evolutionary framework that transforms model compression into an architectural re-discovery process. By treating pre-trained layers as a library of reusable primitives, LoopPrune optimizes a dynamic execution path where modules can be skipped, executed once, or iterated via controlled loops. This approach effectively decouples effective model depth from parameter count, allowing compressed models to maintain high reasoning capacity. To navigate the vast combinatorial search space, we introduce a hybrid evolutionary strategy enhanced by a Multi-Tier Population Initialization mechanism, which stratifies the search start-point using cross-model elite transfer, structural priors, and Wanda score importance estimation. Extensive experiments on diverse LLM families demonstrate that LoopPrune sets a new state-of-the-art across all sparsity levels. Notably, LoopPrune identifies efficient iterative patterns that allow compressed models to match or even surpass the zero-shot reasoning accuracy of their dense counterparts on specific benchmarks, while maintaining near-lossless perplexity at high retention rates. Code is available at https://github.com/ra225/LoopPrune.",
+        "authors": [
+          {
+            "authorId": "2603336385",
+            "name": "Shang Wang"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.32834",
+          "CorpusId": 298387964
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.32834, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "a5256c9536c3c9572a5ee0239e15329ea620734e",
+        "title": "LoopPrune: Evolutionary Module Selection with Iterative Execution for Efficient Large Language Model Compression",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "LoopPrune is introduced, an evolutionary framework that transforms model compression into an architectural re-discovery process that allows compressed models to match or even surpass the zero-shot reasoning accuracy of their dense counterparts on specific benchmarks, while maintaining near-lossless perplexity at high retention rates."
+        },
+        "url": "https://www.semanticscholar.org/paper/a5256c9536c3c9572a5ee0239e15329ea620734e",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.36591": {
+      "cached_at": "2026-12-24T06:33:42.176302+00:00",
+      "data": {
+        "abstract": "Nature-inspired metaheuristics are widely criticized as nominal innovations that add new names but limited testable content. Whether neurodynamics can contribute beyond metaphor remains open, and this paper answers in the affirmative at three levels. In approach, the leaky-integrate-and-fire (LIF) and threshold reset mechanism of spike-frequency adaptation (SFA) is turned into stagnation accumulation and threshold escape in optimization. The resulting slow adaptation channel is mounted on the inertial kernel of particle swarm optimization (PSO) and the oscillatory kernel of the sine cosine algorithm (SCA), written as different-order special cases of one master equation so that kernel dynamical order becomes the controlled variable. All claims are tested through previously proposed falsifiable predictions. On the CEC2022 benchmark, the two new algorithms deliver direct performance gains from the injected mechanisms, while kernel order determines the distribution shape of the channel's value and its optimal rhythm. Opposite trends between the two kernels, and a single dimension-amplified counterexample to the insensitivity claim, are registered as a partial falsification. All seven quantitative predictions hold in instrumented runs, upgrading the borrowing of neurodynamics from analogy to tested mechanistic correspondence. In spirit, this work offers a replicable route that borrows mechanisms with explicit mathematical form, isolates variables through controlled pairs, and openly registers negative results, turning whether inspiration provides testable content from a slogan into an operational design requirement. GitHub link: https://github.com/BINUCOE/Neurodynamic_Swarm_Optimization.",
+        "authors": [
+          {
+            "authorId": "2277992784",
+            "name": "Xu He"
+          },
+          {
+            "authorId": "2267153805",
+            "name": "Xiao-Lin Meng"
+          },
+          {
+            "authorId": "2317560281",
+            "name": "You-Dong Zhang"
+          },
+          {
+            "authorId": "2387635233",
+            "name": "Wen-Xuan Yin"
+          },
+          {
+            "authorId": "2289677300",
+            "name": "Feng-Yuan Liu"
+          },
+          {
+            "authorId": "2603840458",
+            "name": "Yu-Qing Ma"
+          },
+          {
+            "authorId": "2372387520",
+            "name": "Xiang-Dong An"
+          },
+          {
+            "authorId": "102551240",
+            "name": "Jing-Nan Liu"
+          }
+        ],
+        "citationCount": 1,
+        "externalIds": {
+          "ArXiv": "2612.36591",
+          "CorpusId": 298492565
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.36591, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "af22a9883a34350fc447650e0f965150da649515",
+        "title": "One Nervous System, Two Bodies: A Controlled Comparison of Inertial and Oscillatory Motion Kernels in Neurodynamics-Inspired Adaptive-Drift Swarm Optimization",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "In spirit, this work offers a replicable route that borrows mechanisms with explicit mathematical form, isolates variables through controlled pairs, and openly registers negative results, turning whether inspiration provides testable content from a slogan into an operational design requirement."
+        },
+        "url": "https://www.semanticscholar.org/paper/af22a9883a34350fc447650e0f965150da649515",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "title:acesearcher bootstrapping reasoning and search for llms via reinforced self play": {
       "cached_at": "2026-06-29T05:15:21.571589+00:00",
       "data": {
