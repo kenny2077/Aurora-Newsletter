@@ -20904,6 +20904,563 @@
         "year": 2026
       }
     },
+    "arxiv:2612.40852": {
+      "cached_at": "2026-12-26T06:28:15.582948+00:00",
+      "data": {
+        "abstract": "Driver cognitive workload recognition is crucial for driving safety and intelligent driving assistance systems. Multimodal physiological signals provide a promising approach for cognitive workload assessment by directly reflecting human drivers'internal cognitive states. However, multi-scale spatio-temporal variations in physiological signals and temporal asynchrony across modalities limit the modeling of cognitive workload-related information (e.g., short-term fluctuations, long-term temporal dependencies). To address these issues, we propose an Attention-Guided Multimodal Physiological Signal Fusion Network (AMPF-Net), which utilizes EEG, ECG, EDA, and gaze for end-to-end driver cognitive workload recognition. The proposed network consists of two key components: Global-Local Spatio-Temporal Feature Extraction Backbone (GL-STFB) and Round-Robin Cross-Attention Fusion Module (RCFM). GL-STFB extracts workload-related features through multi-scale spatio-temporal modeling and cross-scale interaction. RCFM employs a round-robin cross-attention mechanism to select and align complementary cross-modal features at different time steps, improving the quality of fused features. We evaluate the proposed method on the public CL-Drive, CLARE, and ADABase datasets using both 10-fold and leave-one-subject-out cross-validation. Experimental results show that AMPF-Net achieves state-of-the-art performance under multiple modality combinations. The code is available at https://github.com/Wenzhuo-Liu/AMPF-Net.",
+        "authors": [
+          {
+            "authorId": "2190728495",
+            "name": "Wen-Zhuo Liu"
+          },
+          {
+            "authorId": "2604590493",
+            "name": "Yi-Fan Duan"
+          },
+          {
+            "authorId": "2355368582",
+            "name": "Qian-Nan Guo"
+          },
+          {
+            "authorId": "2111744373",
+            "name": "Yun Du"
+          },
+          {
+            "authorId": "2218131795",
+            "name": "Zhao-Kun Chen"
+          },
+          {
+            "authorId": "2355673575",
+            "name": "Zi-Kun Zhou"
+          },
+          {
+            "authorId": null,
+            "name": "Zi-Rui Li"
+          },
+          {
+            "authorId": "2323024988",
+            "name": "Chen Lv"
+          },
+          {
+            "authorId": "2353550092",
+            "name": "Wen-Shuo Wang"
+          },
+          {
+            "authorId": "2403263066",
+            "name": "Hua-Ping Liu"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.40852",
+          "CorpusId": 298618284
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.40852, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "1aa130d32e9b36b8582e1d9817fa223ef07eb170",
+        "title": "Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "An Attention-Guided Multimodal Physiological Signal Fusion Network (AMPF-Net) is proposed, which utilizes EEG, ECG, EDA, and gaze for end-to-end driver cognitive workload recognition and achieves state-of-the-art performance under multiple modality combinations."
+        },
+        "url": "https://www.semanticscholar.org/paper/1aa130d32e9b36b8582e1d9817fa223ef07eb170",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.40954": {
+      "cached_at": "2026-12-26T06:27:31.127105+00:00",
+      "data": {
+        "abstract": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots'limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/.",
+        "authors": [
+          {
+            "authorId": null,
+            "name": "Yi-Chong Zhang"
+          },
+          {
+            "authorId": "2354285415",
+            "name": "Jia-Yi Qian"
+          },
+          {
+            "authorId": "2604740527",
+            "name": "Yan-Xiang Zhu"
+          },
+          {
+            "authorId": "2392999110",
+            "name": "Zi-Zhuo Wang"
+          },
+          {
+            "authorId": "2241350057",
+            "name": "Jason Jabbour"
+          },
+          {
+            "authorId": "2256993495",
+            "name": "Zi-Shen Wan"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.40954",
+          "CorpusId": 298616984
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.40954, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "b4a5060b63f41162c1fc3b588d2742a7f143f47e",
+        "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "EmbodiedPerf is presented, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation that covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms."
+        },
+        "url": "https://www.semanticscholar.org/paper/b4a5060b63f41162c1fc3b588d2742a7f143f47e",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41016": {
+      "cached_at": "2026-12-26T06:28:04.126983+00:00",
+      "data": {
+        "abstract": "Users working with deep research agents may revise their requirements as research progresses, yet most existing benchmarks evaluate single-turn tasks with fixed requirements, leaving adaptation to these changes insufficiently assessed. We introduce EvolvingResearch, a multi-turn benchmark that supports fair, turn-by-turn comparisons of deep research agents'ability to adapt to evolving user requirements across 4 scenarios motivated by real-world research needs. Building on DRACO tasks and their original rubrics, we structure task requirements and apply predefined update rules to construct 150 multi-turn research tasks spanning 543 annotated turns, covering (1) deepening, (2) requirement withdrawal, (3) direction switching, and (4) mixed scenarios. Each task pairs a predefined user-query sequence shared across agents with turn-specific criteria for evaluating each complete report along 3 dimensions: (1) continuing requirement satisfaction, (2) newly applicable requirement satisfaction, and (3) scope compliance. Experiments with 5 frontier models in a shared ReAct harness reveal incomplete and uneven adaptation. Model strengths vary across scenarios and evaluation dimensions, while scope compliance is a shared weakness, particularly in direction switching. Turn-level analyses further show that satisfaction of continuing requirements can decline as tasks change, and previously satisfied requirements may go unmet when users return to them. We make EvolvingResearch and its evaluation code available at https://github.com/zjukg/EvolvingResearch to support systematic analysis of adaptation failures that single-turn evaluation alone does not readily reveal.",
+        "authors": [
+          {
+            "authorId": "2604724414",
+            "name": "Xia Hu"
+          },
+          {
+            "authorId": "2365315571",
+            "name": "Shao-Xiong Yang"
+          },
+          {
+            "authorId": "2604790885",
+            "name": "Yi-Bo Fan"
+          },
+          {
+            "authorId": null,
+            "name": "Jun Xu"
+          },
+          {
+            "authorId": "2273904059",
+            "name": "Meng-Shu Sun"
+          },
+          {
+            "authorId": "2604740323",
+            "name": "Xing-Yu Lu"
+          },
+          {
+            "authorId": "2256109363",
+            "name": "Wen Zhang"
+          },
+          {
+            "authorId": "2144200945",
+            "name": "Hua-Jun Chen"
+          },
+          {
+            "authorId": "2370986503",
+            "name": "Jun Zhou"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41016",
+          "CorpusId": 298617087
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41016, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "59216a17dd72fe23091b1cc3c9d437d0f594bb77",
+        "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "EvolvingResearch is introduced, a multi-turn benchmark that supports fair, turn-by-turn comparisons of deep research agents'ability to adapt to evolving user requirements across 4 scenarios motivated by real-world research needs."
+        },
+        "url": "https://www.semanticscholar.org/paper/59216a17dd72fe23091b1cc3c9d437d0f594bb77",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41057": {
+      "cached_at": "2026-12-26T06:27:15.448669+00:00",
+      "data": {
+        "abstract": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.",
+        "authors": [
+          {
+            "authorId": "2279864665",
+            "name": "Yu-Zhong Zhao"
+          },
+          {
+            "authorId": "2329233091",
+            "name": "Ling-Jie Jiang"
+          },
+          {
+            "authorId": "2257230381",
+            "name": "Yi-Ling Jia"
+          },
+          {
+            "authorId": "2297920756",
+            "name": "Xun Wu"
+          },
+          {
+            "authorId": "2068324576",
+            "name": "Daixuan Cheng"
+          },
+          {
+            "authorId": "1379581011",
+            "name": "Teng-Chao Lv"
+          },
+          {
+            "authorId": "2087004998",
+            "name": "Zhi-Liang Peng"
+          },
+          {
+            "authorId": "2285706464",
+            "name": "Shao-Han Huang"
+          },
+          {
+            "authorId": "2294850817",
+            "name": "Li Dong"
+          },
+          {
+            "authorId": "2114843952",
+            "name": "Lei Cui"
+          },
+          {
+            "authorId": "2253471545",
+            "name": "Fu-Ru Wei"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41057",
+          "CorpusId": 298617284
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41057, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "e006cbde2422dec4a5ac4f062342184263782a0b",
+        "title": "Nesterov Policy Optimization",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings."
+        },
+        "url": "https://www.semanticscholar.org/paper/e006cbde2422dec4a5ac4f062342184263782a0b",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41122": {
+      "cached_at": "2026-12-26T06:27:29.019181+00:00",
+      "data": {
+        "abstract": "Gaussian Splatting (GS) enables SLAM systems to construct dense maps with high-quality rendering, but balancing localization accuracy, rendering quality, and computational efficiency remains challenging. Classical sparse SLAM provides efficient localization but limited geometric priors for Gaussian mapping, while learning-based dense visual estimation introduces substantial computational costs. Geometric foundation models (GFMs) offer an alternative by providing dense geometric priors through feed-forward inference. Therefore, we propose HyViGS-SLAM, an efficient hybrid GS-SLAM system that combines classical visual-inertial estimation with GFM in an asynchronous architecture. A classical visual-inertial estimator provides real-time pose estimates, while a GFM predicts dense geometric priors. The Gaussian mapper incrementally constructs and optimizes the map using these geometric priors. To further improve mapping efficiency, we organize Gaussian map expansion and optimization at the batch level and decouple density control from the number of optimization iterations. Experiments on multiple real-world datasets demonstrate that HyViGS-SLAM achieves competitive localization accuracy and high-quality rendering while reducing computational and memory requirements. Across ORI sequences R03-R05, HyViGS-SLAM achieves 2.36 to 3.02 times the reported frame rates of VINGS-Mono and VIGS-SLAM, with 57.9% to 71.8% lower reported peak GPU memory usage. We will release our source code at https://geneta2580.github.io/HyViGS-SLAM.io/.",
+        "authors": [
+          {
+            "authorId": "2448445231",
+            "name": "Jun-Xiang Pang"
+          },
+          {
+            "authorId": "38512773",
+            "name": "Li-Pu Zhou"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41122",
+          "CorpusId": 298617707
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41122, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "f124dd2d58c4d519a1eafef0ca256eda2e3c1243",
+        "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work proposes HyViGS-SLAM, an efficient hybrid GS-SLAM system that combines classical visual-inertial estimation with GFM in an asynchronous architecture that achieves competitive localization accuracy and high-quality rendering while reducing computational and memory requirements."
+        },
+        "url": "https://www.semanticscholar.org/paper/f124dd2d58c4d519a1eafef0ca256eda2e3c1243",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41207": {
+      "cached_at": "2026-12-26T06:27:47.504401+00:00",
+      "data": {
+        "abstract": "Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is difficult because the signal is both weak and mixed. It is weak because it arrives as free-form text with no success oracle, and because each remark covers only a fragment of what a task requires, so a reusable lesson emerges only after many remarks are aggregated. It is mixed because a single remark may point to a flawed procedure, a missing fact, or a skill applied where it does not belong. Existing methods each maintain a single kind of store and therefore absorb only part of this signal. Memory systems retain facts but never distill them into procedures, while skill-evolution methods distill procedures but discard the facts and never learn when a skill should not be applied. To address this, we present SkillWeave, which learns from feedback logs alone, without a success oracle or parameter updates, by jointly evolving a skill library, an evidence-grounded knowledge base, and the applicability conditions of each skill. Logs are processed in batches. Each batch first extracts missing facts, then groups logs into task topics, and finally creates or revises one skill per topic together with the conditions that govern its use. On user-feedback benchmarks covering legal, academic, and open-domain tasks, SkillWeave outperforms up to eight memory and skill-evolution baselines across three backbone LLMs, and it stays competitive on long-document tasks. Code is available at https://github.com/bebr2/SkillWeave .",
+        "authors": [
+          {
+            "authorId": "2291343927",
+            "name": "Changyue Wang"
+          },
+          {
+            "authorId": "2441892372",
+            "name": "Run-Zhong Qiao"
+          },
+          {
+            "authorId": "2256982003",
+            "name": "Qing-Yao Ai"
+          },
+          {
+            "authorId": null,
+            "name": "Mo Yu"
+          },
+          {
+            "authorId": "2459440151",
+            "name": "Blaze Chen"
+          },
+          {
+            "authorId": "2147219374",
+            "name": "Wei-Hang Su"
+          },
+          {
+            "authorId": "2258690221",
+            "name": "Min Zhang"
+          },
+          {
+            "authorId": "1783406",
+            "name": "Yi-Qun Liu"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41207",
+          "CorpusId": 298616894
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41207, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "33edf684ba577bb00640d3fe1d7681bae6779f6d",
+        "title": "Evolving Agent Expertise from Conversational Feedback",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "SkillWeave is presented, which learns from feedback logs alone, without a success oracle or parameter updates, by jointly evolving a skill library, an evidence-grounded knowledge base, and the applicability conditions of each skill."
+        },
+        "url": "https://www.semanticscholar.org/paper/33edf684ba577bb00640d3fe1d7681bae6779f6d",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41316": {
+      "cached_at": "2026-12-26T06:27:26.916431+00:00",
+      "data": {
+        "abstract": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM). Stage 2 evaluates six dimensions: temporal reporting, therapeutic-class consistency, disease context, comedications, patient severity, and FDA labeling. Stage 3 uses two coordinated large language model agents to integrate these findings and assess evidence from PubMed and ClinicalTrials.gov, with deterministic validation and targeted self-correction. Across myeloma, leukemia, and lymphoma, the framework investigated 5,223 candidate signals; 5,220 (99.9%) completed investigation and passed automated validation. External evidence supported 41.3-43.5% of core drug-event associations, and 42.4-46.2% of signals had at least one supported contextual component. External support was negligibly correlated with disproportionality strength. Cross-model comparison showed greater consistency in core association assessments than in individual evidence components. These results demonstrate the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection. Code: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation",
+        "authors": [
+          {
+            "authorId": "2305918580",
+            "name": "Hossein Sholehrasa"
+          },
+          {
+            "authorId": "2248958100",
+            "name": "Xuan Xu"
+          },
+          {
+            "authorId": "2261381114",
+            "name": "Shahzad Raza"
+          },
+          {
+            "authorId": "1736546",
+            "name": "Doina Caragea"
+          },
+          {
+            "authorId": "2323663684",
+            "name": "M. T. Shaukat"
+          },
+          {
+            "authorId": "5507318",
+            "name": "F. Anwer"
+          },
+          {
+            "authorId": "1399844817",
+            "name": "M. Jaberi-Douraki"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41316",
+          "CorpusId": 298617204
+        },
+        "fieldsOfStudy": [
+          "Biology",
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41316, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "c798b1d2ed2fc35d8ca1c1f0e2a14b5ffff6987f",
+        "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "The results demonstrate the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection."
+        },
+        "url": "https://www.semanticscholar.org/paper/c798b1d2ed2fc35d8ca1c1f0e2a14b5ffff6987f",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41432": {
+      "cached_at": "2026-12-26T06:27:17.543089+00:00",
+      "data": {
+        "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+        "authors": [
+          {
+            "authorId": "2332090045",
+            "name": "Abdelrahman W. A. Elsayed"
+          },
+          {
+            "authorId": "2182687736",
+            "name": "Ahmed Heakl"
+          },
+          {
+            "authorId": "1388529476",
+            "name": "Abdelrahman M. Shaker"
+          },
+          {
+            "authorId": "2247880858",
+            "name": "F. Khan"
+          },
+          {
+            "authorId": "2375050886",
+            "name": "Salman H. Khan"
+          }
+        ],
+        "citationCount": 2,
+        "externalIds": {
+          "ArXiv": "2612.41432",
+          "CorpusId": 298617562
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41432, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "7e36cd03fcdb31247432c1eea8b711d01c732883",
+        "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work asks the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs, and calls this looped weight-space programming."
+        },
+        "url": "https://www.semanticscholar.org/paper/7e36cd03fcdb31247432c1eea8b711d01c732883",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41454": {
+      "cached_at": "2026-12-26T06:28:13.485104+00:00",
+      "data": {
+        "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA",
+        "authors": [
+          {
+            "authorId": "2588940973",
+            "name": "Ying Wu"
+          },
+          {
+            "authorId": "2588886825",
+            "name": "Bo-Xuan Dong"
+          },
+          {
+            "authorId": "2588926957",
+            "name": "He-Shuai Li"
+          },
+          {
+            "authorId": "2588960746",
+            "name": "Xuan-Chen Liu"
+          },
+          {
+            "authorId": "2353280746",
+            "name": "Yuan-Hao Guo"
+          },
+          {
+            "authorId": "2362652276",
+            "name": "Jun-Yi Hu"
+          },
+          {
+            "authorId": "2589410704",
+            "name": "Wei-Jia Wu"
+          },
+          {
+            "authorId": "2266802195",
+            "name": "Zhen-Xiong Tan"
+          },
+          {
+            "authorId": "2588964394",
+            "name": "Wei-Hao Yu"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41454",
+          "CorpusId": 298618091
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41454, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "14dcd338335508dc5ea52eefe62afd824061c0c9",
+        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks, and the gap widens with more data."
+        },
+        "url": "https://www.semanticscholar.org/paper/14dcd338335508dc5ea52eefe62afd824061c0c9",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "title:acesearcher bootstrapping reasoning and search for llms via reinforced self play": {
       "cached_at": "2026-06-29T05:15:21.571589+00:00",
       "data": {
