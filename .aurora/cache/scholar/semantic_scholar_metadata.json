@@ -20904,6 +20904,50 @@
         "year": 2026
       }
     },
+    "arxiv:2612.40790": {
+      "cached_at": "2026-12-27T06:18:15.616493+00:00",
+      "data": {
+        "abstract": "Bayesian quantile regression provides a rigorous probabilistic framework to model quantile-specific predictor effects and quantify their uncertainty. In this article, we propose PC-LeanQR, a computationally efficient Bayesian method for high-dimensional quantile regression. The method integrates a continuous spike-and-slab prior with a partially collapsed thinned Gibbs sampler to achieve both computational scalability and estimation accuracy. The sampler targets a thinned joint posterior that retains the full precision block for active coefficients while permitting conditionally independent updates for inactive ones. Meanwhile, it explores alternative active sets by sequentially updating each inclusion indicator alongside its corresponding coefficient. Under regularity conditions, we establish model selection consistency within the hierarchical Bayesian framework. Extensive simulations demonstrate that PC-LeanQR outperforms both Bayesian and frequentist penalized competitors in parameter estimation and prediction. Furthermore, compared to other MCMC methods, it achieves greater sampling efficiency and produces the narrowest credible intervals. Finally, an application to rat eye TRIM32 data confirms its predictive performance at extreme quantiles and its ability to identify predictors whose importance differs across quantile levels. The \\texttt{R} code that implements our method is available on GitHub at \\href{https://github.com/jhwu9603-sketch/PC-LeanQR}{\\texttt{PC-LeanQR}}.",
+        "authors": [
+          {
+            "authorId": "2604736773",
+            "name": "Jia-Hao Wu"
+          },
+          {
+            "authorId": "2604585116",
+            "name": "Shan-Shan Qin"
+          },
+          {
+            "authorId": "1825748391",
+            "name": "Archer Gong Zhang"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.40790",
+          "CorpusId": 298617285
+        },
+        "fieldsOfStudy": [
+          "Mathematics"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.40790, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "14b323c202a21e430a1d97dba37b76c1b11efe82",
+        "title": "PC-LeanQR: Partially Collapsed Lean Gibbs Sampling for High-Dimensional Quantile Regression",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This article proposes PC-LeanQR, a computationally efficient Bayesian method for high-dimensional quantile regression that outperforms both Bayesian and frequentist penalized competitors in parameter estimation and prediction and achieves greater sampling efficiency and produces the narrowest credible intervals."
+        },
+        "url": "https://www.semanticscholar.org/paper/14b323c202a21e430a1d97dba37b76c1b11efe82",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "arxiv:2612.40852": {
       "cached_at": "2026-12-26T06:28:15.582948+00:00",
       "data": {
