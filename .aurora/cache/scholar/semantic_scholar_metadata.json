@@ -20904,6 +20904,123 @@
         "year": 2026
       }
     },
+    "arxiv:2612.39043": {
+      "cached_at": "2026-12-28T07:12:29.105466+00:00",
+      "data": {
+        "abstract": "Mamba-2's State Space Duality (SSD) enables hardware-efficient chunk-wise recurrence, yet its computational efficiency does not translate proportionally into prefill latency. Despite accounting for less than 5% of FLOPs, SSD consumes nearly 20% of prefill latency, motivating us to examine temporal dependencies across SSD heads. While SSD applies full recurrence uniformly, recurrent contributions to the SSD output vary substantially in temporal range across heads. We quantify this heterogeneity by defining the effective recurrence distribution and its expected lag, Effective Recurrence Length (ERL). Our ERL analysis reveals that most heads concentrate their contributions at short temporal lags, whereas long-range recurrence is confined to a small subset of heads. The head-wise ERL ordering also remains stable across input distributions, revealing a quasi-static recurrence structure. Building on this, we propose SERESA, a training-free framework that selectively restricts recurrence. SERESA determines the number of restricted heads from the ERL distribution and selects heads that retain the most contribution within a prescribed recurrence length. It reduces their intra- and inter-chunk computation while recovering boundary-crossing contributions through boundary correction, leaving full recurrence for the remaining heads. Without additional training or input-dependent reselection, SERESA restricts 78% to 83% of heads across Mamba-2 and Nemotron-H while closely matching full-recurrence baseline perplexity and downstream accuracy. SERESA achieves SSD core speedups of 1.75$\\times$ to 2.02$\\times$ and end-to-end prefill speedups of 1.06$\\times$ to 1.22$\\times$ on its own and up to 1.29$\\times$ with projection quantization. Code is available at https://github.com/cau-hai-lab/SERESA.git.",
+        "authors": [
+          {
+            "authorId": "2526803860",
+            "name": "Byoungchan Ko"
+          },
+          {
+            "authorId": "2319438702",
+            "name": "Min-Seok Kang"
+          },
+          {
+            "authorId": "2526189539",
+            "name": "K. Lee"
+          },
+          {
+            "authorId": "2290040243",
+            "name": "Chan-Young Kim"
+          },
+          {
+            "authorId": "2108926667",
+            "name": "Hyunwoo J. Kim"
+          },
+          {
+            "authorId": "2369647897",
+            "name": "Dahuin Jung"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.39043",
+          "CorpusId": 298572408,
+          "DOI": "10.48550/arxiv.2612.39043"
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.39043, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": "CCBY",
+          "status": "GREEN",
+          "url": "https://arxiv.org/pdf/2612.39043"
+        },
+        "paperId": "a2ba63d6b9fba2a70444acfce5a82bb2c1dcc102",
+        "title": "SERESA: Selective Recurrence Restriction for State Space Duality Acceleration",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "The ERL analysis reveals that most heads concentrate their contributions at short temporal lags, whereas long-range recurrence is confined to a small subset of heads, and proposes SERESA, a training-free framework that selectively restricts recurrence."
+        },
+        "url": "https://www.semanticscholar.org/paper/a2ba63d6b9fba2a70444acfce5a82bb2c1dcc102",
+        "venue": "arXiv.org",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.40788": {
+      "cached_at": "2026-12-28T07:12:26.961607+00:00",
+      "data": {
+        "abstract": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the estimated poses are inevitably noisy, and residual errors can remain even after reference refinement. We observe that the reference errors that affect task success change at contact: an error of the whole hand slows down learning before contact, and an error of the fingers can break the grasp after contact. Based on this observation, we present DexTrust, a residual RL framework that decides which part of the reference to trust, and when. A tactile contact gate detects contact from fingertip forces. Before contact, the reward follows the hand-object distance in simulation, and after contact, it follows the motion of the reference object. DexTrust further corrects the bias of the reference online and restarts episodes from pre-contact states that the policy has reached. On DexYCB and TACO, DexTrust outperforms existing methods on three dexterous hands, and on ACE-Data-0 it remains robust as the reference quality decreases. It trains each policy in about half an hour on a single GPU. Project page: https://haoxuanxu1024.github.io/DexTrust/",
+        "authors": [
+          {
+            "authorId": "2395485171",
+            "name": "Hao-Xuan Xu"
+          },
+          {
+            "authorId": "2258337690",
+            "name": "Ying-Hao Liu"
+          },
+          {
+            "authorId": "2374257454",
+            "name": "Cheng-Feng Zhao"
+          },
+          {
+            "authorId": "2362703536",
+            "name": "Hao-Ran Xu"
+          },
+          {
+            "authorId": "2604733436",
+            "name": "Yao Sun"
+          },
+          {
+            "authorId": "2362530555",
+            "name": "Liang Pan"
+          },
+          {
+            "authorId": "2382840774",
+            "name": "Yuan Liu"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.40788",
+          "CorpusId": 298617364
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.40788, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "1e2398f354baedcbfc0dc0ee7c5ffa242ca26146",
+        "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "DexTrust is presented, a residual RL framework that decides which part of the reference to trust, and when is chosen, and on DexYCB and TACO, DexTrust outperforms existing methods on three dexterous hands, and on ACE-Data-0 it remains robust as the reference quality decreases."
+        },
+        "url": "https://www.semanticscholar.org/paper/1e2398f354baedcbfc0dc0ee7c5ffa242ca26146",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "arxiv:2612.40790": {
       "cached_at": "2026-12-27T06:18:15.616493+00:00",
       "data": {
@@ -21260,6 +21377,118 @@
         "year": 2026
       }
     },
+    "arxiv:2612.41128": {
+      "cached_at": "2026-12-28T07:12:42.591928+00:00",
+      "data": {
+        "abstract": "Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, particularly with the emergence of flow-based policies. However, existing post-training methods primarily optimize individual manipulation tasks and struggle to extend to multi-task settings. A promising direction is On-Policy Distillation (OPD), which enables continual policy improvement from student-generated trajectories, but adapting OPD to flow-based VLA models remains an open challenge. In this paper, we propose MF-OPD, the first On-Policy Distillation framework for flow-based VLA models, enabling effective multi-task post-training while remaining practical for real-world robotic deployment. Building on the ReinFlow formulation, we recast the deterministic flow sampling process as a stochastic one and derive a per-step on-policy distillation objective over continuous action chunks. To eliminate the need for expensive online teacher interaction, we introduce an Offline Observation Buffer, which preserves on-policy supervision by accumulating observations from student rollouts. Furthermore, we propose Teacher Confidence Weighting to mitigate unreliable supervision under out-of-distribution observations, leading to more stable and effective optimization. Extensive experiments in both simulation and real-world environments demonstrate that MF-OPD consistently outperforms existing post-training baselines on diverse multi-task manipulation benchmarks, achieving an average improvement of 19.3% in simulation and 36.7% on real-world tasks while remaining practical for deployment on physical robots.",
+        "authors": [
+          {
+            "authorId": "2349397350",
+            "name": "Yi-Fan Chang"
+          },
+          {
+            "authorId": "2150092260",
+            "name": "Jiang-Nan Shao"
+          },
+          {
+            "authorId": "2349399535",
+            "name": "Xiao-Feng Wang"
+          },
+          {
+            "authorId": "2292092480",
+            "name": "Guo-Sheng Zhao"
+          },
+          {
+            "authorId": "2395637062",
+            "name": "Xin-Yu Zhou"
+          },
+          {
+            "authorId": "2218230392",
+            "name": "Heng-Tao Li"
+          },
+          {
+            "authorId": "2461926838",
+            "name": "Bo-Yuan Wang"
+          },
+          {
+            "authorId": "2256954306",
+            "name": "Guan Huang"
+          },
+          {
+            "authorId": "2109516240",
+            "name": "Zheng Zhu"
+          },
+          {
+            "authorId": "2279835308",
+            "name": "Xin-Gang Wang"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41128",
+          "CorpusId": 298617064
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "eb0fc228ae45c6e32b13873e4ce51f3d2540a08b",
+        "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Extensive experiments demonstrate that MF-OPD consistently outperforms existing post-training baselines on diverse multi-task manipulation benchmarks, achieving an average improvement of 19.3% in simulation and 36.7% on real-world tasks while remaining practical for deployment on physical robots."
+        },
+        "url": "https://www.semanticscholar.org/paper/eb0fc228ae45c6e32b13873e4ce51f3d2540a08b",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41143": {
+      "cached_at": "2026-12-28T07:13:25.470703+00:00",
+      "data": {
+        "abstract": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0 when each builds its own; on ARLoop, pairing one policy's writes with another's reads beats both, and changes propagate through unread passes into generation and dialogue. Tracing read dependencies gives exact prefill critical paths (linear in prompt length with lookahead), copying bounds, and $2R-3$ prefix classes for $2^R-R-1$ two-slot policies. In vLLM, class-keyed prefixes prevent silent corruption and halve 8K serving time on 8-token replies ($1.04\\times$ at 256), while read-only terminal reuse (RTR-RO) shares one trained-depth prefix across depths ($2.97\\times$ faster prefill; 72 to 24 GiB at 12 passes) and shows when extra passes beat native depth. The code is available at https://github.com/ElementQi/looped-kv.",
+        "authors": [
+          {
+            "authorId": "2364978718",
+            "name": "Meng-Qi Li"
+          },
+          {
+            "authorId": "2386890118",
+            "name": "Xiao Li"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41143",
+          "CorpusId": 298617107
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41143, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "399533e4ebe824d276894e935da31019d611a58b",
+        "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "A looped Transformer reuses its layers across passes per token, writing new keys and values (KV) each pass as each pass reads earlier KV and forwards its hidden state, coupling how well a policy reads a cache with the cache it builds."
+        },
+        "url": "https://www.semanticscholar.org/paper/399533e4ebe824d276894e935da31019d611a58b",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "arxiv:2612.41207": {
       "cached_at": "2026-12-26T06:27:47.504401+00:00",
       "data": {
@@ -21320,6 +21549,262 @@
           "text": "SkillWeave is presented, which learns from feedback logs alone, without a success oracle or parameter updates, by jointly evolving a skill library, an evidence-grounded knowledge base, and the applicability conditions of each skill."
         },
         "url": "https://www.semanticscholar.org/paper/33edf684ba577bb00640d3fe1d7681bae6779f6d",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41238": {
+      "cached_at": "2026-12-28T07:12:44.731974+00:00",
+      "data": {
+        "abstract": "Models that follow instructions in English often fail when a bilingual user mixes the same request with another language. A single score hides why. We present CS-IF, a benchmark of 5,977 conversations over ten language pairs, in which every code-switched (CS) conversation has an English twin with the same task and the same code-checked constraints. All 13 models we evaluate do worse under CS, by 24 to 56 percentage points. We split this loss into drift, replying in the wrong language, and parsing failure, missing a constraint whatever the reply language. Drift dominates for French, Spanish, and Russian, and it grows with English performance. Parsing failure dominates for the four Dravidian pairs in open-weight models, and native negation phrases cause part of it. Asking for English replies recovers at most 23% of the gap, whereas fine-tuning a model on its own verified answers to the English twins recovers 90 to 93% in three of four models and transfers to unseen language pairs. Data, verifiers, and code are available at https://github.com/RamnathKumar181/CS-IF.",
+        "authors": [
+          {
+            "authorId": "2258679289",
+            "name": "Ramnath Kumar"
+          },
+          {
+            "authorId": "2404293101",
+            "name": "Cho-Jui Hsieh"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41238",
+          "CorpusId": 298621088
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41238, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "8af2f554145d9f491dc971a121af58a7bd27b970",
+        "title": "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "CS-IF, a benchmark of 5,977 conversations over ten language pairs, in which every code-switched (CS) conversation has an English twin with the same task and the same code-checked constraints, is presented."
+        },
+        "url": "https://www.semanticscholar.org/paper/8af2f554145d9f491dc971a121af58a7bd27b970",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41245": {
+      "cached_at": "2026-12-28T07:12:38.342223+00:00",
+      "data": {
+        "abstract": "KV pairs are evicted once the cache exceeds its budget--a common practice in long-context serving. Existing compression methods default to greedy eviction on a single metric (e.g., accumulated attention). We observe that this greedy rule produces a bipolar\"Matthew split\"quality distribution: some retain or even surpass the uncompressed baseline, while others degrade significantly, so some answers markedly worsen. Motivated by this observation, we develop a training-free re-ranking post-process, named RankKV, which reallocates the host keep set using multiple criteria while retaining a minimum share of the host's attention score. RankKV balances the two poles of this Matthew split, which we attribute to the local optimum induced by single-surrogate greedy eviction. Our experimental results show that behind mainstream compressors (e.g., H2O, SnapKV), the post-process yields a positive gain across a wide range of settings. RankKV maintains the host's already-good prompts while substantially lifting the badly damaged ones. Moreover, it hot-plugs behind existing compressors at no training cost, and reverses this Matthew split. Our code is available at https://github.com/WuGL-CS/RankKV.",
+        "authors": [
+          {
+            "authorId": "2604790923",
+            "name": "Guo-Li Wu"
+          },
+          {
+            "authorId": "2288579877",
+            "name": "Ze-Yi Wen"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41245",
+          "CorpusId": 298621180
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41245, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "13422d2e43d48c14a9a588dae52c210b4c7cd8b4",
+        "title": "Reversing the Matthew Split in KV Retention",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "A training-free re-ranking post-process, named RankKV, which reallocates the host keep using multiple criteria while retaining a minimum share of the host's attention score, and reverses this Matthew split."
+        },
+        "url": "https://www.semanticscholar.org/paper/13422d2e43d48c14a9a588dae52c210b4c7cd8b4",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41272": {
+      "cached_at": "2026-12-28T07:12:40.468135+00:00",
+      "data": {
+        "abstract": "Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a Semantically-guided Dynamic Metric Learning (SDML) framework. Unlike existing methods tied to spatial proximity, SDML constructs a Large Language Model (LLM)-augmented Knowledge Graph (KG) to model traffic nodes as semantic entities within the heterogeneous contexts shaping urban traffic dynamics. It synergizes structured KG representation with the powerful semantic reasoning of LLMs, yielding semantic embeddings as node priors through KG embedding techniques. Building upon these priors, SDML develops a dynamic metric learning model that characterizes traffic state similarities between nodes within a latent metric space. To capture time-varying traffic state correlations among nodes, this model extends conventional metric learning by conditioning learned metrics on temporal contexts, enabling dynamic similarity quantification. The similarity-based formulation inherits the strong generalization capability of metric learning, while achieving remarkable superiority in computational complexity, inference efficiency and model interpretability. Validation on real-world traffic flow and parking datasets demonstrates that SDML outperforms state-of-the-art baselines, including LLM-based approaches. Furthermore, its lightweight design enables millisecond-level inference at low computational cost, especially compared with methods that require LLMs at inference time.",
+        "authors": [
+          {
+            "authorId": "2313879275",
+            "name": "Gui-Long Li"
+          },
+          {
+            "authorId": "2151795431",
+            "name": "Qiong-Hua Liao"
+          },
+          {
+            "authorId": "2316783851",
+            "name": "Jun-Lin He"
+          },
+          {
+            "authorId": "2118181861",
+            "name": "Han-Yu Sun"
+          },
+          {
+            "authorId": "2283673264",
+            "name": "Zi-Han Wan"
+          },
+          {
+            "authorId": "2277421553",
+            "name": "Wei Ma"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41272",
+          "CorpusId": 298617884
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41272, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "6f9c89ec4099f6cfc59fd07b9bd26ebf7ef56024",
+        "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Validation on real-world traffic flow and parking datasets demonstrates that SDML outperforms state-of-the-art baselines, including LLM-based approaches, and its lightweight design enables millisecond-level inference at low computational cost, especially compared with methods that require LLMs at inference time."
+        },
+        "url": "https://www.semanticscholar.org/paper/6f9c89ec4099f6cfc59fd07b9bd26ebf7ef56024",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41276": {
+      "cached_at": "2026-12-28T07:13:04.874284+00:00",
+      "data": {
+        "abstract": "We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious. Ranking by the true likelihood ratio of the monitor scores maximizes overall violation recall at a fixed budget under the assumed deployment distribution, but overall recall averages over violation types. Using three agentic environments, two worker models, and 10,800 labeled decisions, we observe: two cheap monitors (semantic entropy and an LLM judge) have complementary blind spots; auditing by a fitted approximation of the likelihood-ratio ranking catches the type the judge misses less often than random auditing would, at every budget we test; and aggregate metrics do not reveal this. A judge ablation shows that one blind spot comes largely from missing information: revealed the principal's true requirement, the judge ranks those violations about as well as the others. Repairing it, however, can move the starvation to the type the remaining monitor misses, and for a worker whose violations are dominated by one type, score-ranked auditing misses whole types even with the informed monitor (an observational finding). We evaluate remedies as a multi-objective problem, trading overall recall against worst-type recall. In pooled evaluation with full calibration labels, a robust linear program over monitor-score strata recovers the starved type in all environments, but its advantage over the best mixture of ranking and random audits is significant only in configurations with severe starvation; selection rules do not improve on a fixed policy. Analyses of the expanded errands dataset followed a plan frozen before three new seeds were collected, including a prospective evaluation on those seeds.",
+        "authors": [
+          {
+            "authorId": "2598275284",
+            "name": "Aymen Fakhreddine"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41276",
+          "CorpusId": 298617791
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41276, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "a7f3088c084e4c058782665768f1ce22fd4c3b7f",
+        "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "In pooled evaluation with full calibration labels, a robust linear program over monitor-score strata recovers the starved type in all environments, but its advantage over the best mixture of ranking and random audits is significant only in configurations with severe starvation; selection rules do not improve on a fixed policy."
+        },
+        "url": "https://www.semanticscholar.org/paper/a7f3088c084e4c058782665768f1ce22fd4c3b7f",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41298": {
+      "cached_at": "2026-12-28T07:13:02.624741+00:00",
+      "data": {
+        "abstract": "Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics. The uncertainty-set design is critical: it should capture diverse distribution shifts for robustness while excluding unrealistic shifts that lead to overly pessimistic policies. Existing methods often assume rectangular uncertainty, which can combine locally worst-case transitions that cannot coexist in a single environment. Many also rely on standard distribution discrepancy measures:{\\Phi}-divergences ignore support-space geometry, while Wasserstein sets can be computationally challenging in high-dimensional continuous settings. To capture non-rectangular, diverse yet plausible shifts, we construct a generative uncertainty set using flow models which can generate diverse and plausible trajectories. The proposed set captures temporally coupled dynamics shifts through shared model parameters while maintaining consistency with offline data via a tractable flow-matching constraint that implies a Wasserstein bound. Building on this uncertainty model, we develop Generative Uncertainty-Augmented Robust Offline RL (GURO-RL), which addresses value evaluation and adversarial optimization under flow-based uncertainty and finite offline data. Experiments across multiple applications demonstrate that GURO-RL improves policy robustness under diverse distribution shifts.",
+        "authors": [
+          {
+            "authorId": "2392817588",
+            "name": "Jia-Qi Wen"
+          },
+          {
+            "authorId": "2279311839",
+            "name": "Xi Chen"
+          },
+          {
+            "authorId": "2307555702",
+            "name": "Lai-Xi Shi"
+          },
+          {
+            "authorId": "2387873176",
+            "name": "Jian-Yi Yang"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41298",
+          "CorpusId": 298620155
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41298, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "acd50d9e1b41d8fbb2d04026ad12675bbf70918a",
+        "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Generative Uncertainty-Augmented Robust Offline RL (GURO-RL), which addresses value evaluation and adversarial optimization under flow-based uncertainty and finite offline data, and improves policy robustness under diverse distribution shifts."
+        },
+        "url": "https://www.semanticscholar.org/paper/acd50d9e1b41d8fbb2d04026ad12675bbf70918a",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41309": {
+      "cached_at": "2026-12-28T07:12:46.860194+00:00",
+      "data": {
+        "abstract": "A machine learning study compares many configurations of an experiment, and may build on the models and data loaders of other projects. In Python configuration libraries, however, a configuration typically describes a single run. An invalid combination of parameter values may thus be detected only after other runs have completed, and a study that reuses the configuration of another project has to select or declare its alternative values again. We present cinnamon, an open-source Python library that declares the configuration space of a study, namely the set of configurations it compares, independently of the Python classes implementing its experiments, which we call components. A typed configuration declares each parameter with its default value, range, description, and alternative values, as well as the conditions between parameters. A registration binds each configuration to its component through a key, and other configurations, including those of other projects, depend on it by naming this key. Before constructing any component, cinnamon follows these dependencies, derives every combination of alternative values, and rejects each combination that violates a range or a condition, reporting the reason. cinnamon is available under the MIT license at https://github.com/nlp-unibo/cinnamon.",
+        "authors": [
+          {
+            "authorId": "39921439",
+            "name": "F. Ruggeri"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41309",
+          "CorpusId": 298617706
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41309, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "ba902eabdfea291f1d0872dd5cd9573caf22fec1",
+        "title": "cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Cinnamon is an open-source Python library that declares the configuration space of a study, namely the set of configurations it compares, independently of the Python classes implementing its experiments, which the authors call components."
+        },
+        "url": "https://www.semanticscholar.org/paper/ba902eabdfea291f1d0872dd5cd9573caf22fec1",
         "venue": "",
         "year": 2026
       }
@@ -21385,6 +21870,282 @@
         "year": 2026
       }
     },
+    "arxiv:2612.41332": {
+      "cached_at": "2026-12-28T07:13:14.111367+00:00",
+      "data": {
+        "abstract": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
+        "authors": [
+          {
+            "authorId": "2504573661",
+            "name": "Yu-Chi Wang"
+          },
+          {
+            "authorId": "2307562496",
+            "name": "Xinyu Fang"
+          },
+          {
+            "authorId": "144484147",
+            "name": "Rongyao Fang"
+          },
+          {
+            "authorId": "2265491638",
+            "name": "Tian-Cheng Gu"
+          },
+          {
+            "authorId": "2360539226",
+            "name": "Wei-Hao Yu"
+          },
+          {
+            "authorId": "2281913882",
+            "name": "Xi-Lin Wei"
+          },
+          {
+            "authorId": "2605531056",
+            "name": "Yi-Zhou Wang"
+          },
+          {
+            "authorId": "2403252635",
+            "name": "Dayiheng Liu"
+          },
+          {
+            "authorId": "2268799275",
+            "name": "Hong-Sheng Li"
+          },
+          {
+            "authorId": "2277243522",
+            "name": "Shuai Bai"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41332",
+          "CorpusId": 298617542
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41332, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "2064217484558584791ffb00dd494f2e4c799aa8",
+        "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "CADFlow is introduced, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design."
+        },
+        "url": "https://www.semanticscholar.org/paper/2064217484558584791ffb00dd494f2e4c799aa8",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41334": {
+      "cached_at": "2026-12-28T07:13:00.486326+00:00",
+      "data": {
+        "abstract": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged.",
+        "authors": [
+          {
+            "authorId": "2297860458",
+            "name": "Xin-Yuan Xie"
+          },
+          {
+            "authorId": "2504312622",
+            "name": "Zheng Yu"
+          },
+          {
+            "authorId": "2604747407",
+            "name": "Rui-Jie Zhang"
+          },
+          {
+            "authorId": "2382886493",
+            "name": "Yi-Bo Feng"
+          },
+          {
+            "authorId": "2604583221",
+            "name": "Pei-Zheng Yuan"
+          },
+          {
+            "authorId": "2115893331",
+            "name": "Ye-Xing Zhang"
+          },
+          {
+            "authorId": "2526383219",
+            "name": "Xin Deng"
+          },
+          {
+            "authorId": "2605181867",
+            "name": "Shun-Cai Wang"
+          },
+          {
+            "authorId": "2604716916",
+            "name": "Liang Zhang"
+          },
+          {
+            "authorId": "2604582517",
+            "name": "Tian Ding"
+          },
+          {
+            "authorId": "2604728097",
+            "name": "Xiang Li"
+          },
+          {
+            "authorId": "2283306681",
+            "name": "Bing-Yi Jing"
+          },
+          {
+            "authorId": "2284827140",
+            "name": "Ben-You Wang"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41334",
+          "CorpusId": 298616974
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41334, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "2ec8165ff57d5c5ea0e55c2628f4a814e4611723",
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "NumericBridge is introduced, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning and an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations."
+        },
+        "url": "https://www.semanticscholar.org/paper/2ec8165ff57d5c5ea0e55c2628f4a814e4611723",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41368": {
+      "cached_at": "2026-12-28T07:12:56.110255+00:00",
+      "data": {
+        "abstract": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+        "authors": [
+          {
+            "authorId": "2334823173",
+            "name": "Ying-Xin Li"
+          },
+          {
+            "authorId": "2410440614",
+            "name": "Ming-Qiao Liu"
+          },
+          {
+            "authorId": "2356398309",
+            "name": "Kai-Yu Jiang"
+          },
+          {
+            "authorId": "2342355034",
+            "name": "Yiyang Fan"
+          },
+          {
+            "authorId": "2284065313",
+            "name": "Mu-Xi Diao"
+          },
+          {
+            "authorId": "2364610311",
+            "name": "Le-Le Yang"
+          },
+          {
+            "authorId": "2279661258",
+            "name": "Chun-Yang Li"
+          },
+          {
+            "authorId": "2273820302",
+            "name": "Xi-Kai Liu"
+          },
+          {
+            "authorId": "2596317455",
+            "name": "Xiao-Hui Chen"
+          },
+          {
+            "authorId": "2428633768",
+            "name": "Bin Wen"
+          },
+          {
+            "authorId": "2307010787",
+            "name": "Ting-Ting Gao"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41368",
+          "CorpusId": 298617225
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41368, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "20c6676f23a4cc8f939d17170082765ce447ebc1",
+        "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "RSI-Galaxy is a recursive self-improvement framework unifying three coupled stages that aggregates 1,000+ open-source Model Context Protocol services into the verifiable RSI-Task Galaxy and grows a combinatorially diverse RSI-Harness Galaxy."
+        },
+        "url": "https://www.semanticscholar.org/paper/20c6676f23a4cc8f939d17170082765ce447ebc1",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41428": {
+      "cached_at": "2026-12-28T07:12:58.360404+00:00",
+      "data": {
+        "abstract": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain non-dominated on test data in 12 of 18 runs, compared with 7 for the Pareto-based variant. Furthermore, selecting the highest-accuracy prompt from each front achieves accuracy within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost. These results highlight the potential of reflective prompt evolution for multi-objective optimization and demonstrate the value of diversity preservation in producing compact, practical accuracy--cost trade-offs.",
+        "authors": [
+          {
+            "authorId": "2204947577",
+            "name": "S. Hassani"
+          },
+          {
+            "authorId": "2076564",
+            "name": "Amin Nikanjam"
+          },
+          {
+            "authorId": "28069645",
+            "name": "Soroosh Shahtalebi"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41428",
+          "CorpusId": 298617056
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41428, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "c1bb42137ba2920247a669de5f014aca41225603",
+        "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "The proposed Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs, demonstrates the value of diversity preservation in producing compact, practical accuracy--cost trade-offs."
+        },
+        "url": "https://www.semanticscholar.org/paper/c1bb42137ba2920247a669de5f014aca41225603",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "arxiv:2612.41432": {
       "cached_at": "2026-12-26T06:27:17.543089+00:00",
       "data": {
@@ -21433,6 +22194,62 @@
           "text": "This work asks the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs, and calls this looped weight-space programming."
         },
         "url": "https://www.semanticscholar.org/paper/7e36cd03fcdb31247432c1eea8b711d01c732883",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.41434": {
+      "cached_at": "2026-12-28T07:13:16.243646+00:00",
+      "data": {
+        "abstract": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code for perception, motion planning and grasping. During a task, it plans each second of motion for all 57 joints of the Proception 1 robot from camera images and joint measurements, and then observes the result. To study such agents under controlled conditions, we introduce RoboLab-Dex, which places a simulated Proception 1 in the 120 tasks of the RoboLab-120 benchmark. ProDigi solves 110 of these tasks (91.7%), and 113 (94.2%) with scoring corrections, compared with 89.2% for the best published result on RoboLab-120, which uses the original single-arm robot with a parallel-jaw gripper. Ablation studies show that preparation and a movable waist contribute most to this result, and that a newer model helps more than additional reasoning. On the physical robot, ProDigi succeeds zero-shot in 12 of 15 trials across five tasks, including sorting waste and stacking bowls.",
+        "authors": [
+          {
+            "authorId": "2604757038",
+            "name": "Soo-Young Kim"
+          },
+          {
+            "authorId": "2424025364",
+            "name": "Nicolas Dickenmann"
+          },
+          {
+            "authorId": "2220631825",
+            "name": "Sai Haneesh Allu"
+          },
+          {
+            "authorId": "2404621622",
+            "name": "Daniel Wu"
+          },
+          {
+            "authorId": "2604921822",
+            "name": "Jack Xu"
+          },
+          {
+            "authorId": "47989608",
+            "name": "Ankit Goyal"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.41434",
+          "CorpusId": 298619589
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.41434, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "ed64f190e75d716c869c0418ee63c82d33bdbbd0",
+        "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "ProDigi, an agentic policy for bimanual dexterous manipulation, is presented, an agentic policy for bimanual dexterous manipulation that succeeds zero-shot in 12 of 15 trials across five tasks, including sorting waste and stacking bowls."
+        },
+        "url": "https://www.semanticscholar.org/paper/ed64f190e75d716c869c0418ee63c82d33bdbbd0",
         "venue": "",
         "year": 2026
       }
