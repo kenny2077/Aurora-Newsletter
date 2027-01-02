@@ -22378,6 +22378,569 @@
         "year": 2026
       }
     },
+    "arxiv:2612.50244": {
+      "cached_at": "2027-01-02T06:57:22.200987+00:00",
+      "data": {
+        "abstract": "We study the joint posterior of a regression mean vector under a Gaussian prior with a fixed number of unknown covariance scales. We identify a spectral ratio that determines the accuracy of both posterior moment matching and the Kass--Steffey Gaussian approximation. Its numerator sums squared residual eigenvalues on the prior support. Its denominator measures posterior curvature in the scales. Under interior scale conditions, both total variation errors vanish exactly when the ratio vanishes. At bounded ratios, their leading error is a Gaussian comparison involving the mean and covariance scores. When the ratio diverges, the posterior separates from every Gaussian, although moment matching remains accurate for projections of dimension smaller in order than the scale curvature. For quadratic credible regions, we identify the weights most sensitive to scale uncertainty and derive a quantile correction. We characterize when corrected regions also have nominal frequentist coverage. Applications include replicated variance components and a width threshold for Gaussian-readout networks. Simulation code is available on https://github.com/meazz2/gaussian-cov-mixtures.",
+        "authors": [
+          {
+            "authorId": "34662428",
+            "name": "E. Porcu"
+          },
+          {
+            "authorId": "2217229803",
+            "name": "Mohammed El-Amine Azz"
+          },
+          {
+            "authorId": "2991136",
+            "name": "A. Maruotti"
+          },
+          {
+            "authorId": "1741105308",
+            "name": "Marcos M. L\u00f3pez de Prado"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.50244",
+          "CorpusId": 299078527
+        },
+        "fieldsOfStudy": [
+          "Mathematics",
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.50244, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "803a15562154806b0b47f9b444508b9e0e654a2a",
+        "title": "Gaussian approximation for covariance-mixture posteriors",
+        "tldr": null,
+        "url": "https://www.semanticscholar.org/paper/803a15562154806b0b47f9b444508b9e0e654a2a",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.50682": {
+      "cached_at": "2027-01-02T06:56:37.588172+00:00",
+      "data": {
+        "abstract": "Imitation learning has shown strong potential for robotic manipulation, yet its deployment remains limited by insufficient geometric guidance and poor robustness to distribution shifts. Existing 3D visuomotor policies typically generate action chunks directly from the current scene point cloud, without an explicit manipulation-relevant condition that captures the global geometric relationship between the robot and target objects. Consequently, locally plausible predictions may lead to globally unstable action trajectories. Moreover, collecting real-world demonstrations is costly, and the resulting training data often cover only a narrow range of robot-object configurations, causing substantial performance degradation under out-of-distribution evaluation. To address these limitations, we propose a pose-conditioned visuomotor policy with test-time adaptation. Our framework first estimates object-centric 6DoF poses as a sparse yet critical geometric representation, which are then injected into the visuomotor policy as explicit conditions, providing task-relevant guidance on where to manipulate and promoting geometry-aware action generation. During deployment, we further adapt the policy online through test-time optimization, enabling it to accommodate unseen robot-object configurations and environmental variations. Extensive benchmark tests and real-world robotic manipulation demonstrate improved accuracy and robustness during action generation. Project Page: https://cnjianliu.github.io/PoseAdapt/.",
+        "authors": [
+          {
+            "authorId": null,
+            "name": "Jian Liu"
+          },
+          {
+            "authorId": "2502200968",
+            "name": "Shu Chen"
+          },
+          {
+            "authorId": "2372431832",
+            "name": "Jian Xiao"
+          },
+          {
+            "authorId": "2607227802",
+            "name": "Jun-Yao Song"
+          },
+          {
+            "authorId": "2280770466",
+            "name": "Yu-Chang Zhu"
+          },
+          {
+            "authorId": "2343735032",
+            "name": "Na Zhao"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.50682",
+          "CorpusId": 299078961
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.50682, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "99a916783dd76c5473b8d0429637af1b4784c9ab",
+        "title": "PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work proposes a pose-conditioned visuomotor policy with test-time adaptation that first estimates object-centric 6DoF poses as a sparse yet critical geometric representation, which are injected into the visuomotor policy as explicit conditions, providing task-relevant guidance on where to manipulate and promoting geometry-aware action generation."
+        },
+        "url": "https://www.semanticscholar.org/paper/99a916783dd76c5473b8d0429637af1b4784c9ab",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.50728": {
+      "cached_at": "2027-01-02T06:56:05.197101+00:00",
+      "data": {
+        "abstract": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (task-cohesions) whose operand parameters were learned from human demonstrations via Learning from Observation (LfO). Leveraging recent Vision-Language Models (VLMs), we propose LFO-Behavior Tree Generator (LFO-BTG) as the next-generation evolution of this paradigm. Rather than maintaining TSS, we adopt the open execution engine of Graph-as-Policies (GaP) solely as a deterministic runtime for typed Directed Acyclic Graphs (workflow.json), replacing GaP's multi-stage inference engine with a single model-agnostic VLM agent. The executed skills come from our first-principles LfO skill library (SKILL.md), grounded in LfO 2.0: grasping skills from Yoshikawa's closure theory (3 categories) and manipulation skills from Kuhn-Tucker contact-state transitions (12 skills). Experiments show modern VLMs can directly compose these principled skills for tasks such as bottle transfer and pick-handover-insert without human demonstrations. Through video-based closed-loop self-debugging, a single VLM agent combines skill refinement and graph operand updates, completing a three-subgraph workflow in 2-3 turns (1-2 minutes) versus 27 API calls for GaP's native generator. A T-shirt folding study highlights where human-in-the-loop intervention remains useful for deformable objects. Code and skills: https://github.com/katsushi-ikeuchi/LFO-BTG",
+        "authors": [
+          {
+            "authorId": "144015950",
+            "name": "Yoshihiro Sato"
+          },
+          {
+            "authorId": "152700996",
+            "name": "Sunhwi Kang"
+          },
+          {
+            "authorId": "1739452",
+            "name": "K. Ikeuchi"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.50728",
+          "CorpusId": 299079021
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.50728, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "9ffbb14dabcdb81c9f52a551d75186b55a447f23",
+        "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Experiments show modern VLMs can directly compose these principled skills for tasks such as bottle transfer and pick-handover-insert without human demonstrations, and adopt the open execution engine of Graph-as-Policies solely as a deterministic runtime for typed Directed Acyclic Graphs."
+        },
+        "url": "https://www.semanticscholar.org/paper/9ffbb14dabcdb81c9f52a551d75186b55a447f23",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.50734": {
+      "cached_at": "2027-01-02T06:56:07.394342+00:00",
+      "data": {
+        "abstract": "World-action models (WAMs) leverage scenario prediction to provide flow-matching action experts with rich spatiotemporal priors for end-to-end autonomous driving. However, existing WAMs entangle scene conditioning and policy exploration with action-level noise and stochastic transitions, yielding redundant, noise-sensitive world features and limited, inefficient exploration for one-step planners. We train PolarFlow, a one-step planner, with world-guided RL that combines attraction and repulsion in control space. It aggregates multi-view dynamics into compact scene registers and injects these world representations into action generation via asymmetric joint attention and adaptive layer normalization. During training, ExploreNet queries the same registers to guide joint sampling of longitudinal acceleration and yaw rate sequences, generating a group of candidate trajectories per scene for RL. One-step reinforcement flow distillation maps signed advantages derived from intra-group reward differences to a single velocity target. This target jointly updates the world model and planner, steering the policy toward higher-reward maneuvers and away from lower-reward ones. Trained solely on NAVSIM, PolarFlow generates a single trajectory in one step, scoring 93.76 PDMS and 93.00 EPDMS on navtest. It also sets the state of the art in zero-shot planning on nuScenes and in closed-loop driving on HUGSIM and WorldEngine. Code is available at https://github.com/wyh-autonomy/PolarFlow.",
+        "authors": [
+          {
+            "authorId": "2290246001",
+            "name": "Yu-Hao Wei"
+          },
+          {
+            "authorId": "2445374171",
+            "name": "Ze-Lin Xu"
+          },
+          {
+            "authorId": "2163246067",
+            "name": "De-Lin Ouyang"
+          },
+          {
+            "authorId": "2358062448",
+            "name": "Chen Yang"
+          },
+          {
+            "authorId": "2607163649",
+            "name": "Ren-De Cheng"
+          },
+          {
+            "authorId": null,
+            "name": "Ying-Chen Wang"
+          },
+          {
+            "authorId": null,
+            "name": "Jie Li"
+          },
+          {
+            "authorId": "2281202562",
+            "name": "Gang He"
+          },
+          {
+            "authorId": "2336198795",
+            "name": "Zhan-Hua Zhang"
+          },
+          {
+            "authorId": "2272344125",
+            "name": "Guo-Fa Li"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.50734",
+          "CorpusId": 299078277
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.50734, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "370ce983d208e3d5d7cad07e33142aaf16c9b4c8",
+        "title": "PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "PolarFlow is trained, a one-step planner, with world-guided RL that combines attraction and repulsion in control space, and sets the state of the art in zero-shot planning on nuScenes and in closed-loop driving on HUGSIM and WorldEngine."
+        },
+        "url": "https://www.semanticscholar.org/paper/370ce983d208e3d5d7cad07e33142aaf16c9b4c8",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.50890": {
+      "cached_at": "2027-01-02T06:57:12.822794+00:00",
+      "data": {
+        "abstract": "Temporal knowledge graphs have tremendous potential for applications, yet the approaches taken to perform link prediction on them continue to suffer from either degrading performance at distant timesteps for history-based interaction forecasting methods or ineffectiveness against over-squashed neighbors for reinforcement learning-based path reasoning algorithms, let alone the temporal embeddings, which are incapable of extrapolation beyond training timestamps. As an effort to tackle the extrapolative link prediction with generalization capability and efficient neighborhood handling, we present CAPRE, or Counterfactual-Augmented Path-based Reasoning for Extrapolation, a methodological framework built upon path-based reasoning to ensure extrapolative prediction while also sampling negative counterfactuals to help the scoring network distinguish paths of true positives against highly similar negatives. The proposed method also demonstrates generalizability with increasing performance at future timestamps, beyond the training's temporal cutoff, in stark contrast with most of the advanced extrapolation models. Extensive benchmarks on GDELT and ICEWS reveal CAPRE surpasses state-of-the-art methods by over 10% in MRR and Hits@1 and 8% in Hits@3. Temporal evaluations further confirm high extrapolation capability, aligning with design goals and enabling future improvements.",
+        "authors": [
+          {
+            "authorId": "2337962951",
+            "name": "Dang-Nguyen Huynh"
+          },
+          {
+            "authorId": "2374990916",
+            "name": "Minh Khau"
+          },
+          {
+            "authorId": "2397828980",
+            "name": "T. Le"
+          },
+          {
+            "authorId": "2305624933",
+            "name": "H. Le"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.50890",
+          "CorpusId": 286627322,
+          "DBLP": "conf/icaart/HuynhKLL26",
+          "DOI": "10.5220/0014349100004052"
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.50890, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": "CCBYNCND",
+          "status": "HYBRID",
+          "url": "https://doi.org/10.5220/0014349100004052"
+        },
+        "paperId": "4594d722c7247dc25573974bb0cefb76b96ebd76",
+        "title": "CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": null
+        },
+        "url": "https://www.semanticscholar.org/paper/4594d722c7247dc25573974bb0cefb76b96ebd76",
+        "venue": "International Conference on Agents and Artificial Intelligence",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.50913": {
+      "cached_at": "2027-01-02T06:56:09.515652+00:00",
+      "data": {
+        "abstract": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under epistemic uncertainty requires users to mentally simulate how they may unfold and what alternatives might achieve, potentially encouraging deference to imperfect agents. To address this gap, we introduce Forescape (https://github.com/RichardHGL/Forescape_CHI2027), a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making. An empirical study (N=281) compared actions alone with four foresight presentations varying the presence of utility and rationale information. Foresight significantly improved human-agent team performance and reliance calibration, with utility information improving correct override in exploratory analyses. By operationalizing calibrated reliance within agentic workflows, our study informs the design and evaluation of effective oversight in human-agent collaboration.",
+        "authors": [
+          {
+            "authorId": "51149404",
+            "name": "Gaole He"
+          },
+          {
+            "authorId": "2607187939",
+            "name": "Yi-Fan Zhang"
+          },
+          {
+            "authorId": "2411010194",
+            "name": "Tian-Le Ren"
+          },
+          {
+            "authorId": "2607226287",
+            "name": "Ying Huang"
+          },
+          {
+            "authorId": "2410891566",
+            "name": "Brian Y. Lim"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.50913",
+          "CorpusId": 299079248,
+          "DOI": "10.1145/3856830.3875857"
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.50913, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "218b01345194727ca50222f48a582e11315383b0",
+        "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "Forescape is introduced, a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making in human-agent collaboration and informs the design and evaluation of effective oversight in human-agent collaboration."
+        },
+        "url": "https://www.semanticscholar.org/paper/218b01345194727ca50222f48a582e11315383b0",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.50937": {
+      "cached_at": "2027-01-02T06:56:28.244838+00:00",
+      "data": {
+        "abstract": "World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with the wrong sign, which we refer to as a reversed action effect. A driver brakes when closing in on the car ahead, but a single frame only partly shows this closing speed. The model therefore attributes the effect of the speed to the action, and predicts that braking harder reduces the gap to the car ahead. In a highway simulator, the learned effect after one step is -14 times the true effect. It is also reversed in recorded driving, for a regression on nine datasets and for world models trained on five of them. In the simulator, noise on the actions alone does not correct the sign with a single frame, since the expert also reacts to the changes in speed that it causes. Visible motion alone is not reliable either, since the inputs that show it can reveal most of the next action. With sufficiently strong noise, both together correct the sign for models that predict latents (0.58 times the true effect) or generate images (1.05). This combination also corrects the sign when the noise is added to two of the recorded datasets in replay. Since the prediction error on expert driving does not reveal a reversed effect, world models should also be validated with varied actions. Code, models and data are available at https://github.com/jewelben/reversed-action-effects, and a project page at https://jewelben.vercel.app/reversed-action-effects.",
+        "authors": [
+          {
+            "authorId": "2607162801",
+            "name": "Jewel Benny"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.50937",
+          "CorpusId": 299078135
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.50937, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "62cc816866dd4da72d98e2d3ed89499a2a9cb456",
+        "title": "Reversed Action Effects in Driving World Models",
+        "tldr": null,
+        "url": "https://www.semanticscholar.org/paper/62cc816866dd4da72d98e2d3ed89499a2a9cb456",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.50992": {
+      "cached_at": "2027-01-02T06:55:55.898973+00:00",
+      "data": {
+        "abstract": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline. On twelve text, multimodal and omni-modal benchmarks, five of them held out of training, OmniPlex-RL leads on all twelve with 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL.",
+        "authors": [
+          {
+            "authorId": "2314326386",
+            "name": "Hao-Ran Luo"
+          },
+          {
+            "authorId": "2383208246",
+            "name": "Shang Wu"
+          },
+          {
+            "authorId": "2404524316",
+            "name": "Zi-Yue Zhu"
+          },
+          {
+            "authorId": "144562160",
+            "name": "Qi-Ka Lin"
+          },
+          {
+            "authorId": null,
+            "name": "Jia-Pu Wang"
+          },
+          {
+            "authorId": "2607242404",
+            "name": "Si-Qiang Luo"
+          },
+          {
+            "authorId": "26336902",
+            "name": "Anh Tuan Luu"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.50992",
+          "CorpusId": 299078650
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.50992, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "e654e857e0e3b3c86f9d2e37c4dbafe52f7a4669",
+        "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "OmniPlex-RL is proposed, a native omni-modal agent trained by single-rollout RL that introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline."
+        },
+        "url": "https://www.semanticscholar.org/paper/e654e857e0e3b3c86f9d2e37c4dbafe52f7a4669",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.51000": {
+      "cached_at": "2027-01-02T06:56:18.921100+00:00",
+      "data": {
+        "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
+        "authors": [
+          {
+            "authorId": "2314326386",
+            "name": "Hao-Ran Luo"
+          },
+          {
+            "authorId": "2341942027",
+            "name": "Yi-Fan Zhu"
+          },
+          {
+            "authorId": "2607199690",
+            "name": "Mohan Zhu"
+          },
+          {
+            "authorId": "2303737344",
+            "name": "Kai-Wen Xue"
+          },
+          {
+            "authorId": "2300473831",
+            "name": "Fang-Yu Hao"
+          },
+          {
+            "authorId": "2314208302",
+            "name": "Yu Feng"
+          },
+          {
+            "authorId": "26336902",
+            "name": "Anh Tuan Luu"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.51000",
+          "CorpusId": 299078179
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.51000, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "3ba723683973b1b79fa0481df04b355792c833bd",
+        "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "SuperMem is proposed, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call."
+        },
+        "url": "https://www.semanticscholar.org/paper/3ba723683973b1b79fa0481df04b355792c833bd",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.51048": {
+      "cached_at": "2027-01-02T06:56:56.274250+00:00",
+      "data": {
+        "abstract": "Geometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \\emph{$\\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \\emph{chirality-aware}, that distinct geometries and their mirror images remain distinguishable. Existing approaches do not provide both properties at scale. Many $\\operatorname{SE}(n)$-invariant geometric networks are limited by geometric Weisfeiler--Leman expressivity and capture chirality only locally, while popular topological directional transforms, such as the persistent homology transform (PHT), are injective (can distinguish any shape), but therefore not $\\operatorname{SE}(n)$-complete. In this work, we propose \\emph{Circular Topological Transforms} (CIRCUiT), a principled methodology that turns admissible injective directional transforms such as the PHT to be both $\\operatorname{SE}(n)$-complete and chirality-aware on shape classes admitting an equivariant frame. Our construction organizes directional information into ordered circular scans invariant to proper rotations, whereas reflections reverse the scan on appropriate discretizations. We also show that two naive approaches (group averaging and best-directions canonicalization) to symmetrizing directional transforms will fail to detect chirality. Applying our methodology to the PHT, \\textsc{Circ-PHT} achieves perfect chirality-sensitive retrieval on multiple molecular benchmarks and captures long-range chirality across all tested graph distances without the increase in graph density required by the evaluated equivariant transformer. Code is available at https://github.com/Aalto-QuML/Circuit",
+        "authors": [
+          {
+            "authorId": "2311746749",
+            "name": "J. L. Franco"
+          },
+          {
+            "authorId": "2366071483",
+            "name": "Mattie Ji"
+          },
+          {
+            "authorId": "153779567",
+            "name": "Indradyumna Roy"
+          },
+          {
+            "authorId": "2266238603",
+            "name": "Vikas Garg"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.51048",
+          "CorpusId": 299078700
+        },
+        "fieldsOfStudy": [
+          "Computer Science",
+          "Mathematics"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.51048, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "52b87f5c0ff77e04eab073dc90ed6f9009616f35",
+        "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This work proposes a principled methodology that turns admissible injective directional transforms such as the PHT to be bothoperatorname{SE}(n)-complete and chirality-aware on shape classes admitting an equivariant frame and shows that two naive approaches to symmetrizing directional transforms will fail to detect chirality."
+        },
+        "url": "https://www.semanticscholar.org/paper/52b87f5c0ff77e04eab073dc90ed6f9009616f35",
+        "venue": "",
+        "year": 2026
+      }
+    },
+    "arxiv:2612.51060": {
+      "cached_at": "2027-01-02T06:56:46.920634+00:00",
+      "data": {
+        "abstract": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents a highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT.",
+        "authors": [
+          {
+            "authorId": "2192848755",
+            "name": "Ey\u00fcpcan \u00c7elik"
+          },
+          {
+            "authorId": "2486890953",
+            "name": "M. G\u00fcll\u00fc"
+          }
+        ],
+        "citationCount": 0,
+        "externalIds": {
+          "ArXiv": "2612.51060",
+          "CorpusId": 299078403
+        },
+        "fieldsOfStudy": [
+          "Computer Science"
+        ],
+        "influentialCitationCount": 0,
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2612.51060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": null,
+          "status": null,
+          "url": ""
+        },
+        "paperId": "f525237ff626703d946471a422274e8c5a7b3fd4",
+        "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+        "tldr": {
+          "model": "tldr@v2.0.0",
+          "text": "This study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT), which integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity."
+        },
+        "url": "https://www.semanticscholar.org/paper/f525237ff626703d946471a422274e8c5a7b3fd4",
+        "venue": "",
+        "year": 2026
+      }
+    },
     "title:acesearcher bootstrapping reasoning and search for llms via reinforced self play": {
       "cached_at": "2026-06-29T05:15:21.571589+00:00",
       "data": {
